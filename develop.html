@@ -2,13 +2,381 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="refresh" content="0; url=train.html" />
-<link rel="canonical" href="https://worktales.com/train.html" />
-<meta name="robots" content="noindex" />
-<title>Page moved | Worktales</title>
-<script>location.replace("train.html");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Develop: Sales Strategy, Governance &amp; Talent | Worktales</title>
+<meta name="description" content="Worktales Develop: build the strategy, governance, and sales talent your organization needs to perform. Strategy development, talent acquisition, and sales governance design, sequenced to diagnostic findings." />
+<link rel="canonical" href="https://worktales.com/develop.html" />
+<meta name="theme-color" content="#000000" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Develop: Sales Strategy, Governance &amp; Talent | Worktales" />
+<meta property="og:description" content="Build the strategy, governance, and talent needed for long-term sales success." />
+<meta property="og:url" content="https://worktales.com/develop.html" />
+<meta property="og:image" content="https://worktales.com/assets/worktales.png" />
+
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="homepage.css">
 </head>
 <body>
-<p>This page is now <a href="train.html">Train</a>. Redirecting&hellip;</p>
+
+<!-- ============================================================
+     HEADER / NAV  (shared with homepage; links point back to index)
+     ============================================================ -->
+<header class="header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <div class="nav-logo">
+      <a href="index.html" aria-label="Worktales home">
+        <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
+        <span class="sr-only">Worktales</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-menu" id="navMenu">
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Businesses <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="diagnose.html" role="menuitem">
+            <span class="ico"><i class="fas fa-magnifying-glass-chart"></i></span>
+            <span>
+              <span class="label">Diagnose</span>
+              <span class="desc">See what is working, what is not, and where to focus first.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="develop.html" role="menuitem">
+            <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
+            <span>
+              <span class="label">Develop</span>
+              <span class="desc">Build the strategy, governance, and team to perform.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="deliver.html" role="menuitem">
+            <span class="ico"><i class="fas fa-graduation-cap"></i></span>
+            <span>
+              <span class="label">Deliver</span>
+              <span class="desc">Develop people, strengthen leadership, sustain performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Salespeople <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="talent.html" role="menuitem">
+            <span class="ico"><i class="fas fa-compass"></i></span>
+            <span>
+              <span class="label">Join Talent Pool</span>
+              <span class="desc">Join our sales talent network and get matched to roles.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="webinars.html" role="menuitem">
+            <span class="ico"><i class="fas fa-chalkboard-user"></i></span>
+            <span>
+              <span class="label">Webinars</span>
+              <span class="desc">Live sessions on sales skills, careers, and performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="aboutus.html">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============================================================
+     PAGE HERO
+     ============================================================ -->
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="page-hero-grid">
+      <div class="page-hero-copy">
+        <div class="eyebrow"><span>02 / Develop</span></div>
+        <h1>Implementation that <span class="accent">makes change stick.</span></h1>
+        <p class="lede">
+          Diagnosis alone is not enough. Lasting results require the right strategy, governance, and people to sustain performance.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary">Schedule a call <i class="fas fa-arrow-right"></i></a>
+          <a href="diagnose.html" class="btn btn-ghost">Start with the Diagnostic</a>
+        </div>
+      </div>
+
+      <aside class="hire-card">
+        <div class="hire-card-glow"></div>
+        <div class="hire-card-head">
+          <span class="hire-card-eyebrow">What Develop covers</span>
+          <span class="hire-card-title">Three areas of work</span>
+        </div>
+        <div class="wtway">
+          <span class="wtway-rail"></span>
+          <span class="wtway-comet"></span>
+          <ol class="wtway-steps">
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-compass-drafting"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">01 /</span> Strategy Development</span>
+                <span class="wtway-note">Business priorities, growth opportunities, and a practical roadmap for execution</span>
+              </span>
+            </li>
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-user-tie"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">02 /</span> Talent Acquisition</span>
+                <span class="wtway-note">Sales talent network, structured assessment, and evidence-based selection</span>
+              </span>
+            </li>
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-sliders"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">03 /</span> Sales Governance Design</span>
+                <span class="wtway-note">Clear KPIs, structured reviews, and a management meeting cadence</span>
+              </span>
+            </li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE THREE DEVELOP OFFERINGS
+     ============================================================ -->
+<section class="pillars section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">What Develop covers</div>
+      <h2>Build the strategy, governance, and talent <span class="accent">needed for long-term sales success.</span></h2>
+      <p class="pillars-lede">Three areas of work. Which of them you need, and in what order, comes out of the Diagnostic rather than a fixed package.</p>
+    </div>
+
+    <div class="pillar-grid">
+      <article class="pillar-card">
+        <div class="pillar-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-compass-drafting"></i></span>
+          <div class="pillar-heading">
+            <h3 class="pillar-name">Strategy Development</h3>
+            <div class="pillar-subtitle pillar-subtitle--accent">Clarity and focus</div>
+          </div>
+        </div>
+        <p class="pillar-desc">
+          Create clarity, alignment, and focus by defining business priorities, growth opportunities, strategic initiatives, and a practical roadmap for execution.
+        </p>
+        <ul class="pillar-features">
+          <li>Business priorities</li>
+          <li>Growth opportunities</li>
+          <li>Strategic initiatives</li>
+          <li>Practical execution roadmap</li>
+          <li>Strategy workshop facilitation</li>
+        </ul>
+      </article>
+
+      <article class="pillar-card">
+        <div class="pillar-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-user-tie"></i></span>
+          <div class="pillar-heading">
+            <h3 class="pillar-name">Talent Acquisition</h3>
+            <div class="pillar-subtitle pillar-subtitle--accent">The right people</div>
+          </div>
+        </div>
+        <p class="pillar-desc">
+          Save time and reduce hiring risk through access to our sales talent network, structured candidate assessments, and evidence-based selection.
+        </p>
+        <ul class="pillar-features">
+          <li>Curated sales talent network</li>
+          <li>Structured candidate assessment</li>
+          <li>Evidence-based selection</li>
+          <li>Onboarding support</li>
+          <li>90-day follow-up</li>
+        </ul>
+      </article>
+
+      <article class="pillar-card">
+        <div class="pillar-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-sliders"></i></span>
+          <div class="pillar-heading">
+            <h3 class="pillar-name">Sales Governance Design</h3>
+            <div class="pillar-subtitle pillar-subtitle--accent">Consistent execution</div>
+          </div>
+        </div>
+        <p class="pillar-desc">
+          Drive consistent sales performance through clear KPIs, structured performance reviews, reporting, and weekly, monthly, and quarterly management meetings.
+        </p>
+        <ul class="pillar-features">
+          <li>Clear KPIs</li>
+          <li>Structured performance reviews</li>
+          <li>Sales reporting</li>
+          <li>Weekly and monthly management meetings</li>
+          <li>Quarterly business reviews</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TALENT ACQUISITION IN DEPTH
+     ============================================================ -->
+<section class="pillars section-padding" id="talent-acquisition">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Talent Acquisition with Worktales</div>
+      <h2>Hire salespeople built for performance, <span class="accent">not just impressive on paper.</span></h2>
+      <p class="pillars-lede">Our candidates come from a curated network: sourced, screened, and interviewed by us. Every shortlist answers one question: who is most likely to perform in your environment?</p>
+    </div>
+
+    <div class="flow-stage">
+      <ol class="flowsteps">
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-bullseye" aria-hidden="true"></i>
+            <span class="flowstep-num">01</span>
+          </span>
+          <h3 class="flowstep-name">Align</h3>
+          <p class="flowstep-out">A definition of success everyone signs off on.</p>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+            <span class="flowstep-num">02</span>
+          </span>
+          <h3 class="flowstep-name">Source</h3>
+          <p class="flowstep-out">Targeted search across our curated networks.</p>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-clipboard-check" aria-hidden="true"></i>
+            <span class="flowstep-num">03</span>
+          </span>
+          <h3 class="flowstep-name">Assess</h3>
+          <p class="flowstep-out">Commercial capability, motivation, and fit, verified not guessed.</p>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-handshake-angle" aria-hidden="true"></i>
+            <span class="flowstep-num">04</span>
+          </span>
+          <h3 class="flowstep-name">Hire</h3>
+          <p class="flowstep-out">A hire that sticks, supported through onboarding and backed to 90 days.</p>
+        </li>
+      </ol>
+      <p class="flow-close">Every step answers one question: <span class="accent">who is most likely to perform in your environment?</span></p>
+    </div>
+
+    <ul class="stat-tiles">
+      <li class="stat-tile">
+        <div class="num">30%</div>
+        <div class="lbl">Faster time to hire</div>
+      </li>
+      <li class="stat-tile">
+        <div class="num">1K+</div>
+        <div class="lbl">Vetted professionals</div>
+      </li>
+      <li class="stat-tile">
+        <div class="num">85%</div>
+        <div class="lbl">Candidate retention</div>
+      </li>
+      <li class="stat-tile">
+        <div class="num">90</div>
+        <div class="lbl">Days post-hire support</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     CLOSING CTA
+     ============================================================ -->
+<section class="cta-band">
+  <div class="container">
+    <h2>Know what to fix. <span class="accent">Now build what fixes it.</span></h2>
+    <p>
+      Tell us where your sales organization stands today and we&rsquo;ll propose the strategy, governance, and talent work that follows from it.
+    </p>
+    <div class="btns">
+      <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary">Schedule a call <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER  (shared with homepage)
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
+        </div>
+        <p class="tagline">Think Sales. Think Worktales.</p>
+        <p>
+          A sales-focused partner operating as one commercial system: diagnose the sales organization, develop the strategy, governance, and team it needs, and deliver the capability to sustain performance.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Businesses</h4>
+        <ul>
+          <li><a href="diagnose.html">Diagnose</a></li>
+          <li><a href="develop.html">Develop</a></li>
+          <li><a href="deliver.html">Deliver</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Salespeople</h4>
+        <ul>
+          <li><a href="talent.html">Join the talent network</a></li>
+          <li><a href="webinars.html">Webinars</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><span><i class="fas fa-map-marker-alt footer-contact-ico"></i> Badaro, Beirut</span></li>
+          <li><a href="mailto:info@worktales.com"><i class="fas fa-envelope footer-contact-ico"></i> info@worktales.com</a></li>
+          <li><a href="tel:+96181850817"><i class="fas fa-phone footer-contact-ico"></i> +961 81 850 817</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Worktales. All rights reserved.</span>
+      <span>Think Sales. Think Worktales.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="homepage.js" defer></script>
+
 </body>
 </html>

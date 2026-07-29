@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Diagnose: The Sales Excellence Diagnostic | Worktales</title>
+<meta name="description" content="The Worktales Sales Excellence Diagnostic: a structured assessment of 90+ criteria across 9 assessment areas and 3 dimensions, producing an evidence-based Scorecard and a prioritized improvement roadmap." />
+<link rel="canonical" href="https://worktales.com/diagnose.html" />
+<meta name="theme-color" content="#000000" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Diagnose: The Sales Excellence Diagnostic | Worktales" />
+<meta property="og:description" content="See what is working, what is not, and where to focus first. 90+ criteria, 9 assessment areas, 3 dimensions." />
+<meta property="og:url" content="https://worktales.com/diagnose.html" />
+<meta property="og:image" content="https://worktales.com/assets/worktales.png" />
+
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER / NAV  (shared with homepage; links point back to index)
+     ============================================================ -->
+<header class="header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <div class="nav-logo">
+      <a href="index.html" aria-label="Worktales home">
+        <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
+        <span class="sr-only">Worktales</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-menu" id="navMenu">
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Businesses <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="diagnose.html" role="menuitem">
+            <span class="ico"><i class="fas fa-magnifying-glass-chart"></i></span>
+            <span>
+              <span class="label">Diagnose</span>
+              <span class="desc">See what is working, what is not, and where to focus first.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="develop.html" role="menuitem">
+            <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
+            <span>
+              <span class="label">Develop</span>
+              <span class="desc">Build the strategy, governance, and team to perform.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="deliver.html" role="menuitem">
+            <span class="ico"><i class="fas fa-graduation-cap"></i></span>
+            <span>
+              <span class="label">Deliver</span>
+              <span class="desc">Develop people, strengthen leadership, sustain performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Salespeople <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="talent.html" role="menuitem">
+            <span class="ico"><i class="fas fa-compass"></i></span>
+            <span>
+              <span class="label">Join Talent Pool</span>
+              <span class="desc">Join our sales talent network and get matched to roles.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="webinars.html" role="menuitem">
+            <span class="ico"><i class="fas fa-chalkboard-user"></i></span>
+            <span>
+              <span class="label">Webinars</span>
+              <span class="desc">Live sessions on sales skills, careers, and performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="aboutus.html">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============================================================
+     PAGE HERO
+     ============================================================ -->
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="page-hero-grid">
+      <div class="page-hero-copy">
+        <div class="eyebrow"><span>01 / Diagnose</span></div>
+        <h1>The Worktales <span class="accent">Sales Excellence Diagnostic&trade;</span></h1>
+        <p class="lede">
+          A structured assessment that shows you what is working well, what is not, and where to focus first.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary">Schedule a call <i class="fas fa-arrow-right"></i></a>
+          <a href="#scorecard" class="btn btn-ghost">See a sample scorecard</a>
+        </div>
+      </div>
+
+      <aside class="hire-card">
+        <div class="hire-card-glow"></div>
+        <div class="hire-card-head">
+          <span class="hire-card-eyebrow">What you receive</span>
+          <span class="hire-card-title">Three deliverables</span>
+        </div>
+        <div class="wtway">
+          <span class="wtway-rail"></span>
+          <span class="wtway-comet"></span>
+          <ol class="wtway-steps">
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-compass"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">01 /</span> Insights Discovery Personal Profiles</span>
+                <span class="wtway-note">One profile for each assessed team member, covering sales preferences, strengths, and opportunities for development</span>
+              </span>
+            </li>
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-list-check"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">02 /</span> Sales Excellence Scorecard</span>
+                <span class="wtway-note">Overall score, RAG ratings, key findings, and a prioritized 12-month implementation roadmap</span>
+              </span>
+            </li>
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-chalkboard-user"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">03 /</span> Executive Presentation</span>
+                <span class="wtway-note">Findings presented to leadership, translating scorecard results into clear priorities and a practical roadmap</span>
+              </span>
+            </li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+
+    <div class="hero-meta hero-proof">
+      <div class="hero-meta-item">
+        <div class="num">90+</div>
+        <div class="lbl">Assessment criteria</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">9</div>
+        <div class="lbl">Assessment areas</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">3</div>
+        <div class="lbl">Dimensions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHEN TO COMMISSION IT: six indicators
+     ============================================================ -->
+<section class="pillars section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">When to commission it</div>
+      <h2>Six indicators the Diagnostic <span class="accent">is the right starting point.</span></h2>
+    </div>
+
+    <ul class="principles-grid principles-grid--3up">
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-arrow-trend-down"></i></span>
+        <h3>Revenue is flat or declining</h3>
+        <p>Leadership needs an objective view of whether the constraint is strategy, execution, or capability.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-rotate"></i></span>
+        <h3>Training has not delivered results</h3>
+        <p>Previous development initiatives did not lead to lasting behavior change or better sales performance.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-chart-column"></i></span>
+        <h3>No pipeline visibility</h3>
+        <p>Leadership has no clear visibility into the sales pipeline or future opportunities.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span>
+        <h3>Inconsistent team performance</h3>
+        <p>Sales performance varies across the team, and successful behaviors are not consistently shared.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-users"></i></span>
+        <h3>New leadership, inherited team</h3>
+        <p>A new commercial leader needs an objective view of capabilities, process gaps, and priorities before taking action.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-rocket"></i></span>
+        <h3>Growth ambition, same approach</h3>
+        <p>Growth targets have increased, but the current sales approach is no longer enough.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE DIAGNOSTIC 3P FRAMEWORK
+     ============================================================ -->
+<section class="pillars section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">The Diagnostic 3P Framework</div>
+      <h2>3 dimensions. 9 assessment areas. <span class="accent">90+ assessment criteria.</span></h2>
+      <p class="pillars-lede">The framework measures across performance, process, and people, so a finding can be traced to the part of the commercial system that produced it.</p>
+    </div>
+
+    <div class="framework-3p">
+      <div class="f3p-head">
+        <p>Dimension</p>
+        <p>What it measures</p>
+        <p>Executive question</p>
+        <p>Assessment areas</p>
+      </div>
+
+      <div class="f3p-row">
+        <p class="f3p-dim">Performance</p>
+        <p class="f3p-measures">Commercial direction and business outcomes</p>
+        <p class="f3p-question">Are we pursuing the right commercial direction and achieving desired business outcomes?</p>
+        <ul class="f3p-areas">
+          <li>Commercial Direction <span class="f3p-count">9 criteria</span></li>
+          <li>Commercial Performance <span class="f3p-count">9 criteria</span></li>
+        </ul>
+      </div>
+
+      <div class="f3p-row">
+        <p class="f3p-dim">Process</p>
+        <p class="f3p-measures">Effectiveness, consistency, and governance of sales execution</p>
+        <p class="f3p-question">Do we have effective and consistent sales processes that enable successful execution?</p>
+        <ul class="f3p-areas">
+          <li>Sales Process <span class="f3p-count">24 criteria</span></li>
+          <li>Pipeline Management <span class="f3p-count">10 criteria</span></li>
+          <li>Sales Enablement <span class="f3p-count">7 criteria</span></li>
+          <li>Sales Governance <span class="f3p-count">10 criteria</span></li>
+        </ul>
+      </div>
+
+      <div class="f3p-row">
+        <p class="f3p-dim">People</p>
+        <p class="f3p-measures">Leadership, behavioural capability, and team effectiveness</p>
+        <p class="f3p-question">Do we have the leadership, capability, and team effectiveness to achieve sustainable sales performance?</p>
+        <ul class="f3p-areas">
+          <li>Sales Capability <span class="f3p-count">6 criteria</span></li>
+          <li>Leadership Effectiveness <span class="f3p-count">8 criteria</span></li>
+          <li>Team Effectiveness <span class="f3p-count">8 criteria</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ASSESSMENT METHODOLOGY: how scores are produced
+     ============================================================ -->
+<section class="pillars section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Assessment methodology</div>
+      <h2>How scores <span class="accent">are produced.</span></h2>
+      <p class="pillars-lede">Every criterion is scored on the same five-point maturity scale, so results are comparable across areas and repeatable over time.</p>
+    </div>
+
+    <ul class="maturity-scale">
+      <li class="maturity-step maturity-step--0">
+        <p class="maturity-num">0</p>
+        <p class="maturity-name">Not in Place</p>
+        <p class="maturity-desc">No evidence of capability or practice</p>
+      </li>
+      <li class="maturity-step maturity-step--1">
+        <p class="maturity-num">1</p>
+        <p class="maturity-name">Emerging</p>
+        <p class="maturity-desc">Partially in place; inconsistently applied</p>
+      </li>
+      <li class="maturity-step maturity-step--2">
+        <p class="maturity-num">2</p>
+        <p class="maturity-name">Developing</p>
+        <p class="maturity-desc">Defined and understood; variable adoption</p>
+      </li>
+      <li class="maturity-step maturity-step--3">
+        <p class="maturity-num">3</p>
+        <p class="maturity-name">Established</p>
+        <p class="maturity-desc">Consistently applied with evidence</p>
+      </li>
+      <li class="maturity-step maturity-step--4">
+        <p class="maturity-num">4</p>
+        <p class="maturity-name">Optimized</p>
+        <p class="maturity-desc">Best practice; continuously improved</p>
+      </li>
+    </ul>
+
+    <div class="pillars-intro" style="margin-top:48px">
+      <div class="section-title">RAG ratings</div>
+      <p class="pillars-lede">Applied to every assessment criterion, area, dimension, and to the overall score.</p>
+    </div>
+
+    <ul class="rag-bands">
+      <li class="rag-band is-red">
+        <div class="rag-band-head">
+          <p class="rag-band-range">0.0 &ndash; 1.4</p>
+          <span class="rag-band-tag">Red</span>
+        </div>
+        <p class="rag-band-desc">Critical. Immediate action is needed to improve performance.</p>
+      </li>
+      <li class="rag-band is-amber">
+        <div class="rag-band-head">
+          <p class="rag-band-range">1.5 &ndash; 2.9</p>
+          <span class="rag-band-tag">Amber</span>
+        </div>
+        <p class="rag-band-desc">Developing. Improvement is needed to achieve consistent execution.</p>
+      </li>
+      <li class="rag-band is-green">
+        <div class="rag-band-head">
+          <p class="rag-band-range">3.0 &ndash; 4.0</p>
+          <span class="rag-band-tag">Green</span>
+        </div>
+        <p class="rag-band-desc">Strong. Maintain, monitor, and improve continuously.</p>
+      </li>
+    </ul>
+
+    <p class="flow-close" style="margin-top:40px">
+      Commercial Performance criteria are evaluated against objective business data: revenue against target, growth trends, margin performance, and segment-level analysis. <span class="accent">They are benchmarked where relevant comparators exist.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     DATA COLLECTION: evidence-based by design
+     ============================================================ -->
+<section class="pillars section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Data collection</div>
+      <h2>Evidence-based <span class="accent">by design.</span></h2>
+      <p class="pillars-lede">Every assessment area is cross-validated across multiple sources. No finding rests on a single data point.</p>
+    </div>
+
+    <div class="flow-stage">
+      <ol class="flowsteps">
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-comments" aria-hidden="true"></i>
+            <span class="flowstep-num">01</span>
+          </span>
+          <h3 class="flowstep-name">Leadership Interviews</h3>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-users" aria-hidden="true"></i>
+            <span class="flowstep-num">02</span>
+          </span>
+          <h3 class="flowstep-name">Sales Team Interviews</h3>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-compass" aria-hidden="true"></i>
+            <span class="flowstep-num">03</span>
+          </span>
+          <h3 class="flowstep-name">Insights Discovery Evaluators</h3>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-file-lines" aria-hidden="true"></i>
+            <span class="flowstep-num">04</span>
+          </span>
+          <h3 class="flowstep-name">Document Review</h3>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-database" aria-hidden="true"></i>
+            <span class="flowstep-num">05</span>
+          </span>
+          <h3 class="flowstep-name">CRM &amp; Sales Data Analysis</h3>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-eye" aria-hidden="true"></i>
+            <span class="flowstep-num">06</span>
+          </span>
+          <h3 class="flowstep-name">Meeting &amp; Field Observation</h3>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-chart-line" aria-hidden="true"></i>
+            <span class="flowstep-num">07</span>
+          </span>
+          <h3 class="flowstep-name">Sales Performance Reports</h3>
+        </li>
+        <li class="flowstep">
+          <span class="flowstep-node">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <span class="flowstep-num">08</span>
+          </span>
+          <h3 class="flowstep-name">Customer Feedback</h3>
+          <p class="flowstep-out">Optional</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SAMPLE OUTPUT: the Sales Excellence Scorecard
+     ============================================================ -->
+<section class="pillars section-padding" id="scorecard">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Sample output</div>
+      <h2>The Sales Excellence <span class="accent">Scorecard&trade;</span></h2>
+      <p class="pillars-lede">One page that tells leadership where the commercial system stands, area by area, and what to fix first.</p>
+    </div>
+
+    <div class="scorecard">
+      <div class="scorecard-head">
+        <div>
+          <p class="scorecard-eyebrow">Sales Excellence Scorecard&trade;</p>
+          <p class="scorecard-note">Illustrative example</p>
+        </div>
+        <span class="scorecard-overall">Overall: 1.9/4 &middot; Amber</span>
+      </div>
+
+      <div class="scorecard-body">
+        <section class="scorecard-group">
+          <p class="scorecard-dim">Perf.</p>
+          <ul class="scorecard-rows">
+            <li class="scorecard-row is-amber">
+              <p class="scorecard-label">Commercial Direction</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:55%"></span></div>
+              <p class="scorecard-score">2.2</p>
+              <p class="scorecard-rag">AMB</p>
+            </li>
+            <li class="scorecard-row is-green">
+              <p class="scorecard-label">Commercial Performance</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:65%"></span></div>
+              <p class="scorecard-score">2.6</p>
+              <p class="scorecard-rag">GRN</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="scorecard-group">
+          <p class="scorecard-dim">Proc.</p>
+          <ul class="scorecard-rows">
+            <li class="scorecard-row is-amber">
+              <p class="scorecard-label">Sales Process</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:35%"></span></div>
+              <p class="scorecard-score">1.4</p>
+              <p class="scorecard-rag">AMB</p>
+            </li>
+            <li class="scorecard-row is-red">
+              <p class="scorecard-label">Pipeline Management</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:25%"></span></div>
+              <p class="scorecard-score">1.0</p>
+              <p class="scorecard-rag">RED</p>
+            </li>
+            <li class="scorecard-row is-amber">
+              <p class="scorecard-label">Sales Enablement</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:40%"></span></div>
+              <p class="scorecard-score">1.6</p>
+              <p class="scorecard-rag">AMB</p>
+            </li>
+            <li class="scorecard-row is-red">
+              <p class="scorecard-label">Sales Governance</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:20%"></span></div>
+              <p class="scorecard-score">0.8</p>
+              <p class="scorecard-rag">RED</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="scorecard-group">
+          <p class="scorecard-dim">Peop.</p>
+          <ul class="scorecard-rows">
+            <li class="scorecard-row is-amber">
+              <p class="scorecard-label">Sales Capability</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:42.5%"></span></div>
+              <p class="scorecard-score">1.7</p>
+              <p class="scorecard-rag">AMB</p>
+            </li>
+            <li class="scorecard-row is-amber">
+              <p class="scorecard-label">Leadership Effectiveness</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:50%"></span></div>
+              <p class="scorecard-score">2.0</p>
+              <p class="scorecard-rag">AMB</p>
+            </li>
+            <li class="scorecard-row is-amber">
+              <p class="scorecard-label">Team Effectiveness</p>
+              <div class="scorecard-bar"><span class="scorecard-fill" style="--score:57.5%"></span></div>
+              <p class="scorecard-score">2.3</p>
+              <p class="scorecard-rag">AMB</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <p class="flow-close" style="margin-top:40px">
+      The Diagnostic always comes first. <span class="accent">It determines what Develop and Deliver should contain.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CLOSING CTA
+     ============================================================ -->
+<section class="cta-band">
+  <div class="container">
+    <h2>Ready to see where <span class="accent">your sales organization actually stands?</span></h2>
+    <p>
+      Book a discovery call and let&rsquo;s talk about what&rsquo;s holding your commercial team back, and what it would take to fix it.
+    </p>
+    <div class="btns">
+      <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary">Schedule a call <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER  (shared with homepage)
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
+        </div>
+        <p class="tagline">Think Sales. Think Worktales.</p>
+        <p>
+          A sales-focused partner operating as one commercial system: diagnose the sales organization, develop the strategy, governance, and team it needs, and deliver the capability to sustain performance.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Businesses</h4>
+        <ul>
+          <li><a href="diagnose.html">Diagnose</a></li>
+          <li><a href="develop.html">Develop</a></li>
+          <li><a href="deliver.html">Deliver</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Salespeople</h4>
+        <ul>
+          <li><a href="talent.html">Join the talent network</a></li>
+          <li><a href="webinars.html">Webinars</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><span><i class="fas fa-map-marker-alt footer-contact-ico"></i> Badaro, Beirut</span></li>
+          <li><a href="mailto:info@worktales.com"><i class="fas fa-envelope footer-contact-ico"></i> info@worktales.com</a></li>
+          <li><a href="tel:+96181850817"><i class="fas fa-phone footer-contact-ico"></i> +961 81 850 817</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Worktales. All rights reserved.</span>
+      <span>Think Sales. Think Worktales.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="homepage.js" defer></script>
+
+</body>
+</html>

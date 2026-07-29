@@ -26,6 +26,21 @@
   --border-strong: rgba(241, 241, 242, 0.18);
   --accent-soft: rgba(239, 80, 35, 0.15);
   --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  /* Diagnostic scoring only. Additive: no brand token above changes.
+     Amber diverges from the deck (#F1592A) because that value is
+     indistinguishable from --accent, and most scorecard rows are amber.
+     Never hardcode these hexes in markup, or the palette stops being
+     revertible in one place. */
+  --rag-red: #E5484D;
+  --rag-amber: #FFB020;
+  --rag-green: #30A46C;
+  --rag-green-2: #46C08B;
+  /* Ink variants: the bar colours above are tuned for black and do not carry
+     enough contrast as text on the light scorecard surface. */
+  --rag-red-ink: #C62A30;
+  --rag-amber-ink: #8A5A00;
+  --rag-green-ink: #1F7A50;
 }
 
 *,*::before,*::after { box-sizing: border-box; }
@@ -2680,4 +2695,415 @@ button.nav-link {
   .roles-embed-placeholder { padding: 48px 22px; }
   .roles-embed iframe { min-height: 520px; }
   .roles-embed--form iframe { min-height: 900px; }
+}
+
+/* ============================================================
+   P3 · DIAGNOSTIC COMPONENTS
+   Scorecard, 3P framework matrix, 0-4 maturity scale, RAG bands.
+   RAG colour is always paired with a text label: colour alone is
+   not an accessible encoding and does not survive a palette revert.
+   ============================================================ */
+
+/* --- Shared RAG modifiers -------------------------------------------- */
+.is-red   { --rag: var(--rag-red);   --rag-ink: var(--rag-red-ink); }
+.is-amber { --rag: var(--rag-amber); --rag-ink: var(--rag-amber-ink); }
+.is-green { --rag: var(--rag-green); --rag-ink: var(--rag-green-ink); }
+
+/* --- 1. Sales Excellence Scorecard ----------------------------------- */
+/* Deliberately a light block on a dark site: this is a sample of a real
+   client deliverable, not a page section. The inversion is the point. */
+.scorecard {
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #EFEFEF;
+  color: #111;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.scorecard-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px clamp(20px, 3vw, 34px);
+  background: #000;
+}
+.scorecard-eyebrow {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.scorecard-note {
+  margin: 4px 0 0;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.scorecard-overall {
+  padding: 8px 18px;
+  border-radius: 100px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.scorecard-body {
+  padding: clamp(20px, 3vw, 32px) clamp(20px, 3vw, 34px);
+}
+.scorecard-group + .scorecard-group {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(239, 80, 35, 0.35);
+}
+.scorecard-group {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  align-items: center;
+  gap: 12px;
+}
+.scorecard-dim {
+  margin: 0;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6b6b6b;
+}
+.scorecard-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.scorecard-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 1.1fr) minmax(120px, 1.6fr) 44px 42px;
+  align-items: center;
+  gap: 14px;
+}
+.scorecard-label {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.scorecard-bar {
+  height: 14px;
+  border-radius: 3px;
+  background: #111;
+  overflow: hidden;
+}
+/* --score is a percentage set inline per row: score / 4 * 100 */
+.scorecard-fill {
+  display: block;
+  height: 100%;
+  width: var(--score, 0%);
+  background: var(--rag, var(--accent));
+}
+.scorecard-score {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.scorecard-rag {
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: right;
+  color: var(--rag-ink, #111);
+}
+
+@media (max-width: 720px) {
+  .scorecard-group { grid-template-columns: 1fr; gap: 10px; }
+  .scorecard-row {
+    grid-template-columns: 1fr 44px 42px;
+    grid-template-areas:
+      "label label label"
+      "bar   score rag";
+    gap: 6px 12px;
+  }
+  .scorecard-label { grid-area: label; }
+  .scorecard-bar   { grid-area: bar; }
+  .scorecard-score { grid-area: score; }
+  .scorecard-rag   { grid-area: rag; }
+}
+
+/* --- 2. 3P framework matrix ------------------------------------------ */
+.framework-3p {
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  overflow: hidden;
+  background: linear-gradient(160deg, rgba(35,31,32,0.5) 0%, rgba(0,0,0,0.7) 100%);
+}
+.f3p-head,
+.f3p-row {
+  display: grid;
+  grid-template-columns: 0.7fr 1fr 1.3fr 1.2fr;
+  gap: clamp(16px, 2vw, 32px);
+  padding: clamp(18px, 2.2vw, 26px) clamp(20px, 2.6vw, 32px);
+}
+.f3p-head {
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.f3p-head p { margin: 0; }
+.f3p-row + .f3p-row { border-top: 1px solid var(--border); }
+.f3p-dim {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+.f3p-measures,
+.f3p-question {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+.f3p-question { font-style: italic; }
+.f3p-areas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  font-size: 0.94rem;
+}
+.f3p-count {
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+/* Four columns of prose do not fit narrow: become stacked cards. */
+@media (max-width: 900px) {
+  .f3p-head { display: none; }
+  .f3p-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .f3p-measures::before,
+  .f3p-question::before,
+  .f3p-areas::before {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-style: normal;
+  }
+  .f3p-measures::before { content: "What it measures"; }
+  .f3p-question::before { content: "Executive question"; }
+  .f3p-areas::before    { content: "Assessment areas"; }
+}
+
+/* --- 3. Maturity scale (0-4) ----------------------------------------- */
+.maturity-scale {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.maturity-step {
+  padding: 20px 18px 22px;
+  background: var(--rag, var(--accent));
+  color: #fff;
+  text-align: center;
+}
+.maturity-step:first-child { border-radius: 14px 0 0 14px; }
+.maturity-step:last-child  { border-radius: 0 14px 14px 0; }
+/* Filled blocks carry body text, so they need 4.5:1 against it. The vivid bar
+   tokens only clear the 3:1 graphics threshold, so blocks use the deeper ink
+   values or flip to dark text. */
+.maturity-step--0 { --rag: var(--rag-red-ink); }
+.maturity-step--1 { --rag: var(--accent); color: #2A0E03; }
+.maturity-step--2 { --rag: var(--rag-amber); color: #2b1a00; }
+.maturity-step--3 { --rag: var(--rag-green-ink); }
+.maturity-step--4 { --rag: var(--rag-green-2); color: #04291a; }
+.maturity-num {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1;
+}
+.maturity-name {
+  margin: 8px 0 4px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+.maturity-desc {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+@media (max-width: 760px) {
+  .maturity-scale { grid-template-columns: 1fr; gap: 3px; }
+  .maturity-step:first-child { border-radius: 14px 14px 0 0; }
+  .maturity-step:last-child  { border-radius: 0 0 14px 14px; }
+  .maturity-step {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    align-items: baseline;
+    gap: 4px 14px;
+    text-align: left;
+    padding: 14px 18px;
+  }
+  .maturity-num  { grid-row: span 2; }
+  .maturity-name { margin: 0; }
+}
+
+/* --- 4. RAG bands ---------------------------------------------------- */
+.rag-bands {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rag-band {
+  padding: 22px 24px 24px;
+  background: var(--rag, var(--accent));
+  color: #fff;
+}
+.rag-band:first-child { border-radius: 14px 0 0 14px; }
+.rag-band:last-child  { border-radius: 0 14px 14px 0; }
+/* Same contrast rule as .maturity-step: blocks use ink, amber flips to dark text. */
+.rag-band.is-red   { --rag: var(--rag-red-ink); }
+.rag-band.is-green { --rag: var(--rag-green-ink); }
+.rag-band.is-amber { color: #2b1a00; }
+.rag-band-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.rag-band-range {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 800;
+  line-height: 1;
+}
+.rag-band-tag {
+  padding: 5px 14px;
+  border-radius: 100px;
+  background: #fff;
+  color: #111;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.rag-band-desc {
+  margin: 12px 0 0;
+  font-size: 0.86rem;
+  opacity: 0.92;
+}
+@media (max-width: 760px) {
+  .rag-bands { grid-template-columns: 1fr; gap: 3px; }
+  .rag-band:first-child { border-radius: 14px 14px 0 0; }
+  .rag-band:last-child  { border-radius: 0 0 14px 14px; }
+}
+
+/* Six-item variant: 3x2 as in the deck. The base 5-up grid leaves an orphan. */
+.principles-grid--3up { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 620px) {
+  .principles-grid--3up { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 400px) {
+  .principles-grid--3up { grid-template-columns: 1fr; }
+}
+
+/* .hero-proof pins 3 columns outside any media query, which beats the 560px
+   stack rule. Restore the stack, and add a 4-stat variant. */
+.hero-proof--4up { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) {
+  .hero-proof--4up { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
+  .hero-proof--4up .hero-meta-item + .hero-meta-item::before { display: none; }
+}
+@media (max-width: 560px) {
+  .hero-proof,
+  .hero-proof--4up { grid-template-columns: 1fr; }
+}
+
+/* The decorative glow is positioned outside its card and widens the document
+   on narrow screens. Clip it to the card instead of letting the page scroll. */
+.hire-card { overflow: hidden; }
+
+/* Section-scoped stat tiles (deck slide 11). Unlike .hero-meta, which is a
+   page-summary band, these are cards owned by the section they sit in. */
+.stat-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(16px, 2vw, 28px);
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+}
+.stat-tile {
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  background: linear-gradient(160deg, rgba(35,31,32,0.5) 0%, rgba(0,0,0,0.7) 100%);
+  padding: 26px 26px 24px;
+  transition: transform .35s ease, border-color .35s ease;
+}
+.stat-tile:hover {
+  transform: translateY(-4px);
+  border-color: rgba(239,80,35,0.5);
+}
+.stat-tile .num {
+  font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1;
+}
+.stat-tile .lbl {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+@media (max-width: 900px) {
+  .stat-tiles { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 460px) {
+  .stat-tiles { grid-template-columns: 1fr; }
+}
+
+/* Six-stage variant of the accelerate timeline: plain 3x2 card grid, no
+   arrow connectors. */
+.acc-timeline--grid6 {
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(16px, 2vw, 28px);
+}
+@media (max-width: 900px) {
+  .acc-timeline--grid6 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 620px) {
+  .acc-timeline--grid6 { grid-template-columns: 1fr; }
+}
+
+/* Prose variant of the phase card body (6-stage framework uses a paragraph
+   where the accelerate timeline used a bullet list). */
+.acc-phase-copy {
+  margin: 0;
+  padding: 0 28px 26px;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
 }
