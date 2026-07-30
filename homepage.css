@@ -1552,16 +1552,27 @@ button.nav-link {
   border: 1px solid var(--border-strong);
   border-radius: 16px;
   background: rgba(35,31,32,0.35);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 14px;
+  row-gap: 12px;
+  align-items: center;
 }
 .adv-item .adv-ico {
+  grid-column: 1; grid-row: 1;
   display: inline-flex; align-items: center; justify-content: center;
-  width: 44px; height: 44px; border-radius: 12px;
+  width: 44px; height: 44px; flex: none; border-radius: 12px;
   background: var(--accent-soft); border: 1px solid rgba(239,80,35,0.25);
   color: var(--accent); font-size: 1.05rem;
-  margin-bottom: 16px;
 }
-.adv-item h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.01em; }
-.adv-item p { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0; }
+.adv-item h3 {
+  grid-column: 2; grid-row: 1;
+  font-size: 1.05rem; font-weight: 600; margin: 0; letter-spacing: -0.01em;
+}
+.adv-item p {
+  grid-column: 1 / -1; grid-row: 2;
+  font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;
+}
 
 /* ---- Detail-page hero: split layout + visual card + proof strip ---- */
 .page-hero-grid {
