@@ -6084,6 +6084,65 @@ padding: 40px 0 20px;
     box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
 }
 
+.webinar-register__card--cta {
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding: clamp(28px, 4vw, 44px);
+    text-align: center;
+}
+
+.webinar-register__meta {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+}
+
+.webinar-register__meta li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    font-size: 0.92rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.webinar-register__meta i {
+    color: var(--accent);
+    font-size: 0.9rem;
+}
+
+.webinar-register__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.02rem;
+    padding: 16px 34px;
+}
+
+.webinar-register__btn i {
+    transition: transform 0.25s ease;
+}
+
+.webinar-register__btn:hover i {
+    transform: translateX(4px);
+}
+
+.webinar-register__note {
+    margin: 0;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.55);
+}
+
 .webinar__iframe-wrap {
     display: flex;
     justify-content: center;
