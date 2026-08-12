@@ -2708,6 +2708,42 @@ button.nav-link {
   .roles-embed--form iframe { min-height: 900px; }
 }
 
+/* Native webinar registration form (replaces the RecruitCRM iframe) */
+.webinar-feature .webinar-facts li[hidden],
+.webinar-form[hidden],
+.webinar-form [hidden],
+.webinar-register-empty[hidden] { display: none; }
+.webinar-register {
+  max-width: 640px;
+  margin: 40px auto 0;
+  padding: clamp(24px, 4vw, 36px);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(35,31,32,0.4) 0%, rgba(0,0,0,0.6) 100%);
+}
+.webinar-form .hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form-status {
+  margin: 4px 0 0;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+.form-status.success { color: #7ed492; }
+.form-status.error { color: #f0908f; }
+.form-status a { color: inherit; text-decoration: underline; }
+.webinar-register-empty {
+  margin: 0;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
 /* ============================================================
    P3 · DIAGNOSTIC COMPONENTS
    Scorecard, 3P framework matrix, 0-4 maturity scale, RAG bands.

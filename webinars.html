@@ -115,18 +115,19 @@
         </div>
       </div>
 
-      <!-- Featured upcoming webinar. Update the details below for each new session. -->
-      <aside class="hire-card webinar-feature">
+      <!-- Featured upcoming webinar. Title/date filled from jobs.json
+           (Recruit CRM) by homepage.js; static copy below is the
+           no-upcoming-session fallback. -->
+      <aside class="hire-card webinar-feature" id="webinarFeature">
         <div class="hire-card-glow"></div>
         <div class="hire-card-head">
-          <span class="hire-card-eyebrow">Next live session</span>
-          <span class="hire-card-title">Winning Deals Beyond Your Current Market</span>
+          <span class="hire-card-eyebrow" id="webinarEyebrow">Next live session</span>
+          <span class="hire-card-title" id="webinarTitle">No session scheduled yet &mdash; check back soon</span>
         </div>
         <ul class="webinar-facts">
-          <li><i class="fas fa-calendar-day" aria-hidden="true"></i> Thursday, 9 July</li>
-          <li><i class="fas fa-clock" aria-hidden="true"></i> 6:30 PM &middot; Beirut time</li>
+          <li id="webinarWhen" hidden><i class="fas fa-calendar-day" aria-hidden="true"></i> <span></span></li>
           <li><i class="fas fa-video" aria-hidden="true"></i> Free live webinar, online</li>
-          <li><i class="fas fa-comments" aria-hidden="true"></i> Live Q&amp;A with Nadim</li>
+          <li><i class="fas fa-comments" aria-hidden="true"></i> Live Q&amp;A included</li>
         </ul>
       </aside>
     </div>
@@ -194,7 +195,7 @@
 </section>
 
 <!-- ============================================================
-     REGISTER  (live registration embedded via iframe)
+     REGISTER  (native form → /api/register → Recruit CRM)
      ============================================================ -->
 <section class="pillars section-padding" id="register">
   <div class="container">
@@ -204,9 +205,42 @@
       <p class="pillars-lede">Register below and we&rsquo;ll email you the joining details. Spots are limited, so the sooner you sign up the better.</p>
     </div>
 
-    <div class="roles-embed roles-embed--form">
-      <iframe src="https://recruitcrm.io/apply/17827190227530121798tud"
-              title="Webinar registration"></iframe>
+    <div class="webinar-register" id="webinarRegister">
+      <form class="contact-form webinar-form" data-webinar novalidate>
+        <input type="hidden" name="job_slug" value="">
+        <!-- Honeypot: hidden from humans, bots fill it -->
+        <div class="form-group hp-field" aria-hidden="true">
+          <label for="wb-website">Website</label>
+          <input type="text" id="wb-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="wb-first-name" class="sr-only">First name</label>
+            <input type="text" id="wb-first-name" name="first_name" placeholder="First name" autocomplete="given-name" required>
+          </div>
+          <div class="form-group">
+            <label for="wb-last-name" class="sr-only">Last name</label>
+            <input type="text" id="wb-last-name" name="last_name" placeholder="Last name" autocomplete="family-name" required>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="wb-email" class="sr-only">Email address</label>
+            <input type="email" id="wb-email" name="email" placeholder="Email address" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="wb-phone" class="sr-only">Phone number</label>
+            <input type="tel" id="wb-phone" name="phone" placeholder="Phone number" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="wb-country" class="sr-only">Country</label>
+          <input type="text" id="wb-country" name="country" placeholder="Country" autocomplete="country-name">
+        </div>
+        <button type="submit" class="btn btn-primary contact-submit">Reserve my spot <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+        <p class="form-status" role="status" aria-live="polite" hidden></p>
+      </form>
+      <p class="webinar-register-empty" hidden>There&rsquo;s no live session open for registration right now. Browse the past sessions below, and check back soon for the next one.</p>
     </div>
   </div>
 </section>
