@@ -115,18 +115,17 @@
         </div>
       </div>
 
-      <!-- Featured upcoming webinar. Title/date filled from jobs.json
-           (Recruit CRM) by homepage.js; static copy below is the
-           no-upcoming-session fallback. -->
-      <aside class="hire-card webinar-feature" id="webinarFeature">
+      <!-- Featured upcoming webinar. Hardcoded — update the title, date
+           and the Teams link in the #register section together. -->
+      <aside class="hire-card webinar-feature">
         <div class="hire-card-glow"></div>
         <div class="hire-card-head">
-          <span class="hire-card-eyebrow" id="webinarEyebrow">Next live session</span>
-          <span class="hire-card-title" id="webinarTitle">No session scheduled yet &mdash; check back soon</span>
+          <span class="hire-card-eyebrow">Next live session</span>
+          <span class="hire-card-title">Building Winning Sales Teams</span>
         </div>
         <ul class="webinar-facts">
-          <li id="webinarWhen" hidden><i class="fas fa-calendar-day" aria-hidden="true"></i> <span></span></li>
-          <li><i class="fas fa-video" aria-hidden="true"></i> Free live webinar, online</li>
+          <li><i class="fas fa-calendar-day" aria-hidden="true"></i> Thursday, 20 August &middot; 6:30 PM Beirut</li>
+          <li><i class="fas fa-video" aria-hidden="true"></i> Free live webinar on Microsoft Teams</li>
           <li><i class="fas fa-comments" aria-hidden="true"></i> Live Q&amp;A included</li>
         </ul>
       </aside>
@@ -166,9 +165,13 @@
           <span class="pillar-icon" aria-hidden="true"><i class="fas fa-list-check"></i></span>
           <h3 class="indiv-title">What to expect</h3>
         </div>
-        <p class="indiv-desc">
-          On-time delivery, practical insights backed by real examples, interactive audience polls, and a live Q&amp;A with Nadim. We&rsquo;ll also hand a prize to the most engaged participant.
-        </p>
+        <ul class="indiv-list">
+          <li>A focused session that starts and finishes on time.</li>
+          <li>Practical insights backed by real examples.</li>
+          <li>Interactive audience polls.</li>
+          <li>A live Q&amp;A with Nadim.</li>
+          <li>A prize for the most engaged participant.</li>
+        </ul>
       </article>
 
       <article class="indiv-card">
@@ -176,71 +179,54 @@
           <span class="pillar-icon" aria-hidden="true"><i class="fas fa-users"></i></span>
           <h3 class="indiv-title">Who it&rsquo;s for</h3>
         </div>
-        <p class="indiv-desc">
-          Business owners and founders, sales leaders, sales executives, and business development professionals who want to grow beyond the accounts and markets they already serve.
-        </p>
+        <div class="indiv-pills">
+          <span>Business Owners</span>
+          <span>Founders</span>
+          <span>Sales Leaders</span>
+          <span>Sales Executives</span>
+          <span>Business Development Professionals</span>
+        </div>
+        <p class="indiv-note">Anyone who wants to grow beyond the accounts and markets they already serve.</p>
       </article>
 
-      <article class="indiv-card">
+      <article class="indiv-card indiv-card--wide">
         <div class="indiv-head">
           <span class="pillar-icon" aria-hidden="true"><i class="fas fa-lightbulb"></i></span>
           <h3 class="indiv-title">What you&rsquo;ll leave with</h3>
         </div>
-        <p class="indiv-desc">
-          How to spot the limits of relying on existing relationships, create new opportunities, adapt your approach to new buyers, communicate value clearly, and build the growth mindset that keeps a pipeline full.
-        </p>
+        <ul class="indiv-list indiv-list--cols">
+          <li>How to spot the limits of relying on existing relationships.</li>
+          <li>How to create new opportunities.</li>
+          <li>How to adapt your approach to new buyers.</li>
+          <li>How to communicate value clearly.</li>
+          <li>The growth mindset that keeps a pipeline full.</li>
+        </ul>
       </article>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     REGISTER  (native form → /api/register → Recruit CRM)
+     REGISTER  (external — Microsoft Teams event page)
      ============================================================ -->
 <section class="pillars section-padding" id="register">
   <div class="container">
     <div class="pillars-intro">
       <div class="section-title">Reserve your spot</div>
       <h2>Save your <span class="accent">seat.</span></h2>
-      <p class="pillars-lede">Register below and we&rsquo;ll email you the joining details. Spots are limited, so the sooner you sign up the better.</p>
+      <p class="pillars-lede">Registration is free and takes a minute. You&rsquo;ll get your joining link by email straight from Microsoft Teams.</p>
     </div>
 
-    <div class="webinar-register" id="webinarRegister">
-      <form class="contact-form webinar-form" data-webinar novalidate>
-        <input type="hidden" name="job_slug" value="">
-        <!-- Honeypot: hidden from humans, bots fill it -->
-        <div class="form-group hp-field" aria-hidden="true">
-          <label for="wb-website">Website</label>
-          <input type="text" id="wb-website" name="website" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="contact-row">
-          <div class="form-group">
-            <label for="wb-first-name" class="sr-only">First name</label>
-            <input type="text" id="wb-first-name" name="first_name" placeholder="First name" autocomplete="given-name" required>
-          </div>
-          <div class="form-group">
-            <label for="wb-last-name" class="sr-only">Last name</label>
-            <input type="text" id="wb-last-name" name="last_name" placeholder="Last name" autocomplete="family-name" required>
-          </div>
-        </div>
-        <div class="contact-row">
-          <div class="form-group">
-            <label for="wb-email" class="sr-only">Email address</label>
-            <input type="email" id="wb-email" name="email" placeholder="Email address" autocomplete="email" required>
-          </div>
-          <div class="form-group">
-            <label for="wb-phone" class="sr-only">Phone number</label>
-            <input type="tel" id="wb-phone" name="phone" placeholder="Phone number" autocomplete="tel">
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="wb-country" class="sr-only">Country</label>
-          <input type="text" id="wb-country" name="country" placeholder="Country" autocomplete="country-name">
-        </div>
-        <button type="submit" class="btn btn-primary contact-submit">Reserve my spot <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
-        <p class="form-status" role="status" aria-live="polite" hidden></p>
-      </form>
-      <p class="webinar-register-empty" hidden>There&rsquo;s no live session open for registration right now. Browse the past sessions below, and check back soon for the next one.</p>
+    <div class="webinar-cta">
+      <ul class="webinar-cta-meta">
+        <li><i class="fas fa-calendar-day" aria-hidden="true"></i> Thursday, 20 August</li>
+        <li><i class="fas fa-clock" aria-hidden="true"></i> 6:30 PM Beirut &middot; 45 minutes</li>
+        <li><i class="fas fa-video" aria-hidden="true"></i> Microsoft Teams</li>
+      </ul>
+      <a class="btn btn-primary" href="https://events.teams.microsoft.com/event/8396b603-d66d-4aaa-8b82-682b7f7d55e7@b9a4cec0-1e53-4f27-98af-07a489150a75?source=copyLinkLegacyShareEventDialog" target="_blank" rel="noopener">
+        Register on Microsoft Teams <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      <p class="webinar-cta-note">Free to attend. Seats are limited, so the sooner you sign up the better.</p>
     </div>
   </div>
 </section>

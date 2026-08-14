@@ -231,14 +231,15 @@
       <p class="pillars-lede">Current sales roles from the organizations we partner with. See one that fits? Apply directly, or join the network and we&rsquo;ll keep matching you as new roles open.</p>
     </div>
 
-    <div class="roles-embed">
-      <!-- ============================================================
-           OPEN-ROLES IFRAME GOES HERE.
-           Paste the embed <iframe> (e.g. RecruitCRM jobs board) inside
-           this wrapper, replacing the placeholder below.
-           ============================================================ -->
+    <!-- ============================================================
+         Roles are fetched from /jobs.json and rendered by homepage.js.
+         In production that path is the Cloudflare Pages Function
+         (functions/jobs.json.js) serving Recruit CRM live; locally it
+         is the committed jobs.json snapshot.
+         ============================================================ -->
+    <div class="roles-list" id="rolesList" aria-live="polite" aria-busy="true">
       <div class="roles-embed-placeholder">
-        <p>Live roles board loading here.</p>
+        <p>Loading open roles&hellip;</p>
       </div>
     </div>
   </div>
