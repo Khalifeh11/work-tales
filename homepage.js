@@ -157,6 +157,12 @@ if (rolesList) {
       rolesList.innerHTML = roles.length
         ? `<div class="roles-grid">${roles.map(card).join('')}</div>`
         : notice('No roles are open right now. Join the network and we&rsquo;ll reach out as soon as one fits.');
+
+      // Hero CTA carries the live count once we know it.
+      const rolesCountCta = document.getElementById('rolesCountCta');
+      if (rolesCountCta && roles.length) {
+        rolesCountCta.textContent = `View ${roles.length} open role${roles.length === 1 ? '' : 's'}`;
+      }
     })
     .catch(() => {
       rolesList.innerHTML = notice('We couldn&rsquo;t load the live roles just now.');

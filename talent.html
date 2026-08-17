@@ -111,7 +111,8 @@
         </p>
         <div class="hero-ctas">
           <a href="mailto:info@worktales.com?subject=Join%20the%20Worktales%20sales%20talent%20network&body=Hi%20Worktales%20team%2C%0D%0A%0D%0AI%27d%20like%20to%20join%20your%20sales%20talent%20network.%20A%20bit%20about%20me%3A%0D%0A%0D%0A-%20Current%20role%20%2F%20title%3A%0D%0A-%20Years%20in%20sales%3A%0D%0A-%20Location%20%26%20remote%20preference%3A%0D%0A-%20The%20kind%20of%20role%20I%27m%20looking%20for%3A%0D%0A%0D%0A%28Please%20attach%20your%20CV%20before%20sending.%29%0D%0A%0D%0AThanks%21" class="btn btn-primary">Submit your profile <i class="fas fa-arrow-right"></i></a>
-          <a href="#roles" class="btn btn-ghost">View open roles</a>
+          <!-- label is updated with the live role count by homepage.js -->
+          <a href="#roles" class="btn btn-ghost" id="rolesCountCta">View open roles</a>
         </div>
       </div>
 
@@ -176,6 +177,31 @@
 </section>
 
 <!-- ============================================================
+     OPEN ROLES  (live roles fetched from /jobs.json)
+     ============================================================ -->
+<section class="pillars section-padding" id="roles">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Open roles</div>
+      <h2>Explore <span class="accent">live opportunities.</span></h2>
+      <p class="pillars-lede">Current sales roles from the organizations we partner with. See one that fits? Apply directly, or join the network and we&rsquo;ll keep matching you as new roles open.</p>
+    </div>
+
+    <!-- ============================================================
+         Roles are fetched from /jobs.json and rendered by homepage.js.
+         In production that path is the Cloudflare Pages Function
+         (functions/jobs.json.js) serving Recruit CRM live; locally it
+         is the committed jobs.json snapshot.
+         ============================================================ -->
+    <div class="roles-list" id="rolesList" aria-live="polite" aria-busy="true">
+      <div class="roles-embed-placeholder">
+        <p>Loading open roles&hellip;</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
      WHY JOIN: what being in the network gets you
      ============================================================ -->
 <section class="individuals audience-zone section-padding">
@@ -216,31 +242,6 @@
           Introductions to teams that value context and culture, not just a CV, plus guidance on how to present the chapters of your experience.
         </p>
       </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     OPEN ROLES  (live roles embedded via iframe)
-     ============================================================ -->
-<section class="pillars section-padding" id="roles">
-  <div class="container">
-    <div class="pillars-intro">
-      <div class="section-title">Open roles</div>
-      <h2>Explore <span class="accent">live opportunities.</span></h2>
-      <p class="pillars-lede">Current sales roles from the organizations we partner with. See one that fits? Apply directly, or join the network and we&rsquo;ll keep matching you as new roles open.</p>
-    </div>
-
-    <!-- ============================================================
-         Roles are fetched from /jobs.json and rendered by homepage.js.
-         In production that path is the Cloudflare Pages Function
-         (functions/jobs.json.js) serving Recruit CRM live; locally it
-         is the committed jobs.json snapshot.
-         ============================================================ -->
-    <div class="roles-list" id="rolesList" aria-live="polite" aria-busy="true">
-      <div class="roles-embed-placeholder">
-        <p>Loading open roles&hellip;</p>
-      </div>
     </div>
   </div>
 </section>
