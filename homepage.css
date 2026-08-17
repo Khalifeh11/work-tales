@@ -1381,14 +1381,6 @@ button.nav-link {
   transition: color .2s ease;
 }
 .contact-item-body a:hover { color: var(--accent); }
-.contact-brochure {
-  display: inline-flex; align-items: center; gap: 8px;
-  font-size: 0.82rem; font-weight: 700;
-  letter-spacing: 0.04em; text-transform: uppercase;
-  color: var(--accent);
-}
-.contact-brochure i { transition: transform .25s ease; }
-.contact-brochure:hover i { transform: translateX(4px); }
 .contact-deco {
   position: absolute;
   left: clamp(16px, 2.4vw, 36px); bottom: -6px;
