@@ -1,11 +1,5 @@
-# Playwright CLI artifacts
-.playwright-cli/
-
-# Screenshot artifacts
-hex-*.png
-
-# macOS junk
 .DS_Store
-
-# folders to ignore
-
+.claude/
+skills-lock.json
+_docs/
+WT_CompanyPlaybook_Jul26.pdf

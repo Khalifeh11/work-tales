@@ -14,7 +14,7 @@ There is nothing to build, lint, or test. To preview, open the `.html` files in 
 - **`homepage.css`** — the single stylesheet for every page (~50KB). Dark theme: black background, Montserrat (Google Fonts), Font Awesome icons, accent color `rgba(239,80,35,...)`. CSS custom props like `--text`, `--text-secondary`. All styling lives here.
 - **`homepage.js`** — the single script for every page. Handles: header shadow on scroll, mobile nav toggle, nav dropdowns (click on mobile ≤980px, hover/focus via CSS on desktop), and the contact form. The contact form has **no backend** — it builds a `mailto:info@worktales.com` draft on submit.
 - **`assets/`** — images, logos, SVGs, favicon.
-- **`_docs/`** — source/reference material only (sales PDFs, design system export, meeting notes). Tracked in git but **not part of the deployed site**.
+- **`_docs/`** — source/reference material only (sales PDFs, design system export, meeting notes). Gitignored (local-only) so it never deploys.
 - **`temp.txt`** — scratch CSS snippet, not loaded anywhere.
 
 ## Architecture notes that matter
