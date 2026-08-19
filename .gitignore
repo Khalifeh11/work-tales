@@ -1,8 +1,5 @@
-# Playwright CLI artifacts
-.playwright-cli/
-
-# Screenshot artifacts
-hex-*.png
-
-# folders to ignore
-/plan/
+.DS_Store
+.claude/
+skills-lock.json
+_docs/
+WT_CompanyPlaybook_Jul26.pdf

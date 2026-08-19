@@ -1,305 +1,501 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Worktales | About Us</title>
-    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About: Worktales | Think Sales. Think Worktales.</title>
+<meta name="description" content="Worktales is a sales-focused partner built in Beirut and designed for global execution. We help organizations and sales professionals build lasting working relationships." />
+<link rel="canonical" href="https://worktales.com/aboutus" />
+<meta name="theme-color" content="#000000" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="About: Worktales | Think Sales. Think Worktales." />
+<meta property="og:description" content="A sales-focused partner built in Beirut, designed for global execution, helping organizations and sales professionals write stronger work stories." />
+<meta property="og:url" content="https://worktales.com/aboutus" />
+<meta property="og:image" content="https://worktales.com/assets/worktales.png" />
+
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="homepage.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="nav container">
-            <div class="nav-logo">
-                <a href="index.html">
-                    <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
-                    <span class="sr-only">Worktales</span>
-                </a>
-            </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu nav-actions">
-                <li><a class="nav-link" href="aboutus.html">About Us</a></li>
-                <li><a class="nav-link" href="insights.html">Insights</a></li>
-                <li><a class="nav-link" href="talent.html">For Talent</a></li>
-                <li><a class="nav-link" href="webinars.html">Webinars</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <section class="page-hero about-hero">
-            <div class="container about-hero__grid">
-                <div class="about-hero__image">
-                    <img src="assets/Vector.png" alt="Professional walking through a modern office lobby">
-                </div>
-                <div class="about-hero__content">
-                    
-                    <h1 class="page-title about-hero__title about-hero__title-small">About us</h1>
-                    <p class="page-lead about-hero__lead">
-                       Worktales was founded in response to a hiring market that often prioritizes speed over understanding. We saw talented people overlooked and organizations struggling with roles that looked right on paper but failed in practice. The gap was not skill, it was alignment, and that gap consistently led to missed potential on both sides.
-                    </p>
-                    <p class="page-lead about-hero__lead">
-                       We built Worktales around a simple belief: hiring works best when it starts with clarity. By taking the time to understand how organizations operate and what individuals bring beyond their CVs, we create matches that make sense culturally, professionally, and over time. This approach allows teams to perform better and individuals to grow with intention.
-                    </p>
-                    <p class="page-lead about-hero__lead">
-                       Today, Worktales partners with organizations and talent to build lasting working relationships. Every placement is treated as part of a larger journey, not a one-off decision, ensuring each role becomes a meaningful chapter in a broader work story.
-                    </p>
-                </div>
-            </div>
-        </section>
+<!-- ============================================================
+     HEADER / NAV  (shared with homepage; links point back to index)
+     ============================================================ -->
+<header class="header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <div class="nav-logo">
+      <a href="/" aria-label="Worktales home">
+        <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
+        <span class="sr-only">Worktales</span>
+      </a>
+    </div>
 
-        <section class="leader-message">
-            <div class="container leader-grid">
-                <div class="leader-text">
-                    
-                    <h2 class="leader-title">Message from our leadership</h2>
-                    <div class="leader-columns">
-                        <p>
-                            We believe Lebanese talent has long played a critical role in building teams and solving problems across markets, often without the visibility it deserves. Worktales was founded to change that by connecting this capability with organizations that value contribution, alignment, and long term impact.
-                        </p>
-                        <p>
-                           Built by leaders who have worked closely with teams and performance systems, our approach is grounded in a simple idea: people thrive when placed in the right environment, at the right moment. From Beirut to global markets, we exist to help talent and organizations write stronger, more intentional work stories.
-                        </p>
-                    </div>
-                    <p class="leader-signoff">— AlHasan Khalife<br>Managing Partner</p>
-                </div>
-                <div class="leader-visual" aria-hidden="true">
-                    <div class="leader-shape"></div>
-                    <img src="assets/man.png" alt="">
-                </div>
-            </div>
-        </section>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
-        
-
-        <section class="principles">
-            <div class="container principles-container">
-                <h2 class="section-title">Our Brand Principles</h2>
-                <div class="principles-grid">
-                    <article class="principle">
-                        <div class="principle-icon">
-                            <span aria-hidden="true" class="fa-solid fa-handshake"></span>
-                        </div>
-                        <h3>People Before Positions</h3>
-                        <p>We start with individuals, not job titles or headcount.</p>
-                    </article>
-                    <article class="principle">
-                        <div class="principle-icon">
-                            <span aria-hidden="true" class="fa-solid fa-user"></span>
-                        </div>
-                        <h3>Dignity<br> in Work</h3>
-                        <p>Every career deserves respect, fairness, and stability.</p>
-                    </article>
-                    <article class="principle">
-                        <div class="principle-icon">
-                            <span aria-hidden="true" class="fa-solid fa-users"></span>
-                        </div>
-                        <h3>Clarity<br> Builds Trust</h3>
-                        <p>Transparent processes with no hidden agendas.</p>
-                    </article>
-                    <article class="principle">
-                        <div class="principle-icon">
-                            <span aria-hidden="true" class="fa-solid fa-arrow-up"></span>
-                        </div>
-                        <h3>Data Informed, Human Led</h3>
-                        <p>Insight guides decisions. People make them.</p>
-                    </article>
-                    <article class="principle">
-                        <div class="principle-icon">
-                            <span aria-hidden="true" class="fa-solid fa-hand-holding-heart"></span>
-                        </div>
-                        <h3>Growth Beyond Hiring</h3>
-                        <p>Our responsibility continues well past onboarding.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="faq">
-            <div class="container faq-container">
-                <h2 class="section-title">Frequently Asked Questions</h2>
-                <div class="faq-list">
-                    <details class="faq-item">
-                        <summary>
-                            <span>How is Worktales different from a traditional recruitment agency?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>We work as a long-term talent by combining intentional role definition, careful matching, and ongoing check-ins to ensure expectations, performance, and trust stay aligned over time.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>Can Worktales help if our hiring process is broken or inconsistent?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>Yes that’s often where we add the most value. We help identify bottlenecks, improve job descriptions, align screening criteria, and bring structure to hiring before sourcing begins.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>Do you focus on speed or quality?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>Quality first always. While we respect timelines, our priority is making the right hire, not the fastest one. Speed without alignment often leads to costly rehiring.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>How does Worktales assess cultural and team fit?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>We assess beyond technical skills by evaluating communication style, adaptability, accountability, and alignment with your team dynamics especially important in remote or hybrid environments.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>Can Worktales support us beyond recruitment?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>Yes. We support organizations with hiring strategies, talent advisory, candidate readiness, and employer branding insights acting as a long-term talent partner, not a one-time vendor.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>What does Worktales  do if a role looks good on paper but doesn’t work in reality?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>If a role looks right on paper but doesn’t work in reality, we step in early to reassess expectations with both the client and the talent. We identify the mismatch and realign the role or setup, staying involved to protect outcomes not just the contract.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>What if I’m technically strong but still early in my career?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>Potential matters to us. We look at capability, mindset, and growth, not just years of experience and we position you accordingly.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>Do I need a “perfect” CV to work with Worktales?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>In today’s hiring landscape, a CV needs to meet many criteria beyond good design, including clarity, structure, and ATS compatibility. We recommend reviewing our insights to understand how CVs are evaluated and how to make yours work effectively.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>Will Worktales guarantee me a job?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>We don’t sell guarantees, we build real outcomes. Our work increases your chances by improving how you are presented, matched, and evaluated, but hiring decisions always remain with employers.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>How does Worktales support remote or international opportunities?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>We prepare candidates for remote hiring standards, including CV structure, communication expectations, trust-building, and professional conduct so you’re ready to work with teams across borders.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>What happens to my data and CV after submission?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>Your data is handled with strict confidentiality. We do not sell, share, or publish candidate information without consent. You stay in control of how and where your profile is used.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary>
-                            <span>Does Worktales provide opportunities with both full-time and part-time roles?</span>
-                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                        </summary>
-                        <p>Yes. We support opportunities across full-time and part-time roles, depending on the company’s needs and the candidate’s availability.</p>
-                    </details>
-    
-                </div>
-            </div>
-        </section>
-
-        
-
-        <section id="contact" class="contact section-padding">
-        <div class="container">
-            <h2 class="section-title contact-heading animate-from-bottom">Let's Write Your Next Worktale</h2>
-            <div class="contact-card">
-                <div class="contact-info-pane animate-from-left">
-                    <h3>Contact Information</h3>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <p>Georges Katroux Street, Badaro Beirut, Lebanon</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <p>info@worktales.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <p>+961 81 850 817</p>
-                        </div>
-                    </div>
-                    <div class="contact-shapes">
-                        <img src="assets/c.png" alt="" aria-hidden="true">
-                    </div>
-                </div>
-                <div class="contact-form-pane animate-from-right">
-                    <h3>Send us a Message</h3>
-                    <form class="contact-form">
-                        <div class="contact-row">
-                            <div class="form-group">
-                                <label for="name" class="sr-only">Full Name</label>
-                                <input type="text" id="name" name="name" placeholder="Full Name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email" class="sr-only">Email Address</label>
-                                <input type="email" id="email" name="email" placeholder="Email Address" required>
-                            </div>
-                        </div>
-                            <div class="form-group">
-                                <label for="subject" class="sr-only">Subject</label>
-                                <select id="subject" name="subject" required>
-                                    <option value="">Subject</option>
-                                    <option value="network">Talent hiring inquiry</option>
-                                    <option value="roles">Remote team setup</option>
-                                    <option value="general">Employment and compliance</option>
-                                    <option value="partnership">Partnership opportunity</option>
-                                    <option value="pricing">Talent community registration</option>
-                                    <option value="sourcing">Other</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="message" class="sr-only">Message</label>
-                                <textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
-                            </div>
-                        <button type="submit" class="btn btn-primary contact-submit">Send Message</button>
-                    </form>
-                </div>
-            </div>
+    <ul class="nav-menu" id="navMenu">
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Businesses <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/diagnose" role="menuitem">
+            <span class="ico"><i class="fas fa-magnifying-glass-chart"></i></span>
+            <span>
+              <span class="label">Diagnose</span>
+              <span class="desc">See what is working, what is not, and where to focus first.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/develop" role="menuitem">
+            <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
+            <span>
+              <span class="label">Develop</span>
+              <span class="desc">Build the strategy, governance, and team to perform.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/deliver" role="menuitem">
+            <span class="ico"><i class="fas fa-graduation-cap"></i></span>
+            <span>
+              <span class="label">Deliver</span>
+              <span class="desc">Develop people, strengthen leadership, sustain performance.</span>
+            </span>
+          </a>
         </div>
-    </section>
-    </main>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Salespeople <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/talent" role="menuitem">
+            <span class="ico"><i class="fas fa-compass"></i></span>
+            <span>
+              <span class="label">Join Talent Pool</span>
+              <span class="desc">Join our sales talent network and get matched to roles.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/webinars" role="menuitem">
+            <span class="ico"><i class="fas fa-chalkboard-user"></i></span>
+            <span>
+              <span class="label">Webinars</span>
+              <span class="desc">Live sessions on sales skills, careers, and performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="/aboutus" aria-current="page">About</a></li>
+    </ul>
+  </nav>
+</header>
 
-<!-- Footer -->
+<!-- ============================================================
+     ABOUT US: editorial intro (image + narrative)
+     ============================================================ -->
+<section class="page-hero about-intro">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="about-intro-grid">
+      <figure class="about-intro-media">
+        <span class="about-intro-glow" aria-hidden="true"></span>
+        <img src="assets/session-web.jpg" alt="Sales professionals in a Worktales workshop session around an Insights Discovery wheel">
+      </figure>
+
+      <div class="about-intro-copy">
+        <h1>About <span class="accent">Worktales</span></h1>
+        <p>
+          Worktales was founded on a simple conviction: organizations grow when the right people are in the right roles, equipped to perform. We focus exclusively on sales: the function where talent and performance most directly shape commercial outcomes.
+        </p>
+        <p>
+          We kept seeing capable people overlooked and teams built around roles that looked right on paper but stalled in practice. The gap was rarely skill. It was alignment. So we built Worktales to close it, by understanding how organizations actually sell and what individuals bring beyond a CV.
+        </p>
+        <p>
+          Today we partner with organizations and sales professionals to build lasting working relationships. Every placement, program, and engagement is treated as part of a larger journey, a meaningful chapter in a broader work story.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://scheduler.recruitcrm.io/scheduler?config_id=f7843b29-30e4-4e43-9858-1f6f0a803eeb" class="btn btn-primary">Start a conversation <i class="fas fa-arrow-right"></i></a>
+          <a href="/#services" class="btn btn-ghost">Explore our services</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MESSAGE FROM OUR LEADERSHIP
+     ============================================================ -->
+<section class="welcome section-padding">
+  <div class="container">
+    <div class="welcome-grid">
+      <figure class="welcome-portrait">
+        <img src="assets/man.png" alt="Alhasan Khalife, Managing Partner at Worktales">
+      </figure>
+
+      <div class="welcome-body">
+        <div class="section-title">Message from our leadership</div>
+        <span class="welcome-quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote class="welcome-quote">
+          <p>
+            Growth rarely happens by chance. It is the result of having the right people, the right capabilities, and a culture of performance that enables organizations to consistently create value and develop opportunities.
+          </p>
+          <p>
+            At Worktales, we focus exclusively on sales. We believe every engagement should leave an organization stronger than we found it, creating practical improvements that continue delivering value long after our work is complete.
+          </p>
+          <p>
+            Winning isn&rsquo;t a destination. It&rsquo;s a culture built through the right people, the right strategy, and disciplined execution.
+          </p>
+        </blockquote>
+        <figcaption class="welcome-attribution">
+          <span class="welcome-name">Alhasan Khalife</span>
+          <span class="welcome-role">Managing Partner</span>
+          <span class="welcome-cred"><i class="fas fa-award" aria-hidden="true"></i> ICF-Accredited Coach (ACC)</span>
+        </figcaption>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OUR BRAND PRINCIPLES
+     ============================================================ -->
+<section class="principles section-padding">
+  <div class="container">
+    <div class="pillars-intro principles-intro">
+      <div class="section-title">What we stand for</div>
+      <h2>Our brand <span class="accent">principles.</span></h2>
+    </div>
+
+    <ul class="principles-grid">
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-user-group"></i></span>
+        <h3>People Before Positions</h3>
+        <p>We start with individuals, not job titles or headcount.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-hand-holding-heart"></i></span>
+        <h3>Dignity in Work</h3>
+        <p>Every career deserves respect, fairness, and stability.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-eye"></i></span>
+        <h3>Clarity Builds Trust</h3>
+        <p>Transparent processes, with no hidden agendas.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-chart-simple"></i></span>
+        <h3>Data Informed, Human Led</h3>
+        <p>Insight guides decisions. People make them.</p>
+      </li>
+      <li class="principle">
+        <span class="principle-ico" aria-hidden="true"><i class="fas fa-seedling"></i></span>
+        <h3>Growth Beyond Hiring</h3>
+        <p>Our responsibility continues well past onboarding.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     FREQUENTLY ASKED QUESTIONS
+     ============================================================ -->
+<section class="faq section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Frequently asked</div>
+      <h2>Questions, <span class="accent">answered.</span></h2>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>What does Worktales actually do? Recruiter, trainer, or consultant?</summary>
+        <div class="faq-answer">
+          <p>All three, working as one commercial system across three phases. Diagnose shows what is working, what is not, and where to focus first. Develop builds the strategy, governance, and talent your sales organization needs. Deliver develops people and leadership through practical training programs.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Where does an engagement start?</summary>
+        <div class="faq-answer">
+          <p>With the Sales Excellence Diagnostic&trade;. It assesses 90+ criteria across 9 assessment areas to show what is working well, what is not, and where to focus first. Its findings determine what Develop and Deliver should contain.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do we need all three phases, or just one?</summary>
+        <div class="faq-answer">
+          <p>Clients engage at the phase most relevant to their situation. The Diagnostic always comes first. Subsequent phases are sequenced to its findings, not sold separately.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How is pricing structured?</summary>
+        <div class="faq-answer">
+          <p>Pricing depends on the phases you engage and the scope the Diagnostic defines. We provide a tailored proposal after understanding your requirements.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What happens if a hire doesn&rsquo;t work out?</summary>
+        <div class="faq-answer">
+          <p>Talent Acquisition engagements include onboarding support and a 90-day follow-up after placement. We stay involved to help identify and resolve issues early.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do you develop our existing team, or bring in new people?</summary>
+        <div class="faq-answer">
+          <p>Both, as the findings require. Deliver programs develop your existing salespeople and leaders, tailored through Insights Discovery&reg; profiles. Where the Diagnostic shows a talent gap, Talent Acquisition within Develop brings in new hires through our curated sales talent network.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What&rsquo;s the time commitment from our side?</summary>
+        <div class="faq-answer">
+          <p>It depends on the phases you engage. The Diagnostic defines what each subsequent phase involves before you commit to it, and time commitments are agreed during scoping.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What kind of companies do you work with?</summary>
+        <div class="faq-answer">
+          <p>We work with B2B organizations across MENA and the GCC that rely on sales teams to drive growth, from growing businesses to established commercial organizations.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do you measure success?</summary>
+        <div class="faq-answer">
+          <p>Every engagement begins with clear objectives. We measure success against agreed outcomes, whether that&rsquo;s hiring, capability development, or sales performance.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What is Insights Discovery&reg; and why do you use it?</summary>
+        <div class="faq-answer">
+          <p>Insights Discovery&reg; is a licensed psychometric assessment that helps people understand communication styles, motivations, and behaviors. It creates a common language that improves collaboration, coaching, and performance.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Are you a long term partner or a one off vendor?</summary>
+        <div class="faq-answer">
+          <p>We build long term partnerships. Many clients start with one service and continue working with us as their business and sales teams grow.</p>
+        </div>
+      </details>
+
+      <h3 class="faq-group-title">For Sales Professionals</h3>
+
+      <details class="faq-item">
+        <summary>How often should I update my CV in your database?</summary>
+        <div class="faq-answer">
+          <p>We recommend updating your CV every 6 months to keep your profile current and improve your chances of being matched with the right opportunities. If you change jobs, gain new skills, or earn new certifications, update it sooner.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How is Worktales different from a traditional recruitment agency?</summary>
+        <div class="faq-answer">
+          <p>We specialize exclusively in sales recruitment and stay involved during your first 90 days after placement to help ensure a successful transition.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Will you guarantee me a job?</summary>
+        <div class="faq-answer">
+          <p>No. We can&rsquo;t guarantee a job, but we can improve how you&rsquo;re presented, matched, and evaluated to maximize your chances of success.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do I need a perfect CV to work with you?</summary>
+        <div class="faq-answer">
+          <p>No. Your CV simply needs to clearly present your experience and achievements. If improvements are needed, we&rsquo;ll let you know before sharing it with employers.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What if I&rsquo;m early in my career but have strong technical skills?</summary>
+        <div class="faq-answer">
+          <p>We look beyond years of experience. We assess your potential, capability, and mindset to match you with suitable opportunities.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What happens to my data after I submit it?</summary>
+        <div class="faq-answer">
+          <p>Your information is kept confidential and is never shared without your consent. You remain in control of how your profile is used.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do you place full time and part time roles?</summary>
+        <div class="faq-answer">
+          <p>Yes. We recruit for both full time and part time opportunities, depending on our clients&rsquo; requirements.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section class="cta-band" id="contact">
+  <div class="container">
+    <h2>Let&rsquo;s write your next <span class="accent">worktale</span>.</h2>
+
+
+    <div class="contact-card">
+      <!-- Left: contact information -->
+      <aside class="contact-info">
+        <span class="contact-eyebrow">Reach us directly</span>
+        <h3 class="contact-info-title">Contact Information</h3>
+
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span class="contact-ico" aria-hidden="true"><i class="fas fa-location-dot"></i></span>
+            <div class="contact-item-body">
+              <span class="contact-item-label">Visit</span>
+              <a href="https://maps.google.com/?q=Khanamerian+Building+Badaro+Beirut" target="_blank" rel="noopener">Badaro, Beirut</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-ico" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+            <div class="contact-item-body">
+              <span class="contact-item-label">Email</span>
+              <a href="mailto:info@worktales.com">info@worktales.com</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-ico" aria-hidden="true"><i class="fas fa-phone"></i></span>
+            <div class="contact-item-body">
+              <span class="contact-item-label">Call</span>
+              <a href="tel:+96181850817">+961 81 850 817</a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- decorative geometric monogram -->
+        <svg class="contact-deco" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+          <path d="M2 118V40a38 38 0 0 1 38-38h40" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M40 118V78a38 38 0 0 1 38-38h0" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M78 118a38 38 0 0 0 38-38 38 38 0 0 1 38-38" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="154" cy="42" r="3.5" fill="currentColor"/>
+          <path d="M116 118V96M154 118V80M192 118V58a38 38 0 0 1 26-37" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+      </aside>
+
+      <!-- Right: message form -->
+      <div class="contact-panel">
+        <h3 class="contact-panel-title">Send us a <span class="accent">message</span></h3>
+        <p class="contact-panel-sub">We typically reply within one business day.</p>
+
+        <form class="contact-form" novalidate>
+          <div class="contact-row">
+            <div class="form-group">
+              <label for="name" class="sr-only">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="sr-only">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Email Address" required>
+            </div>
+          </div>
+          <div class="form-group form-select">
+            <label for="subject" class="sr-only">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Subject</option>
+              <option value="diagnose">Sales Excellence Diagnostic (Diagnose)</option>
+              <option value="develop">Strategy, governance, and talent (Develop)</option>
+              <option value="deliver">Training and development (Deliver)</option>
+              <option value="talent">Join the sales talent network</option>
+              <option value="partnership">Partnership opportunity</option>
+              <option value="general">Other</option>
+            </select>
+            <i class="fas fa-chevron-down form-select-chev" aria-hidden="true"></i>
+          </div>
+          <div class="form-group">
+            <label for="message" class="sr-only">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary contact-submit">Send Message <i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER  (shared with homepage)
+     ============================================================ -->
 <footer class="footer">
-    <div class="container">
-            <div class="footer-content">
-                <div class="footer-section animate-from-bottom">
-                    <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
-                    <p>&copy; 2026 Worktales. All rights reserved.</p>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/company/worktalesofficial/"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://www.facebook.com/profile.php?id=61585264022723#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/worktales.official?igsh=d3pieW9veHJmMXVx"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                
-                
-                
-            </div>
-            
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
         </div>
+        <p class="tagline">Think Sales. Think Worktales.</p>
+        <p>
+          A sales-focused partner operating as one commercial system: diagnose the sales organization, develop the strategy, governance, and team it needs, and deliver the capability to sustain performance.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Businesses</h4>
+        <ul>
+          <li><a href="/diagnose">Diagnose</a></li>
+          <li><a href="/develop">Develop</a></li>
+          <li><a href="/deliver">Deliver</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Salespeople</h4>
+        <ul>
+          <li><a href="/talent">Join the talent network</a></li>
+          <li><a href="/webinars">Webinars</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/aboutus">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><span><i class="fas fa-map-marker-alt footer-contact-ico"></i> Badaro, Beirut</span></li>
+          <li><a href="mailto:info@worktales.com"><i class="fas fa-envelope footer-contact-ico"></i> info@worktales.com</a></li>
+          <li><a href="tel:+96181850817"><i class="fas fa-phone footer-contact-ico"></i> +961 81 850 817</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Worktales. All rights reserved.</span>
+      <span>Think Sales. Think Worktales.</span>
+    </div>
+  </div>
 </footer>
-<script src="script.js" defer></script>
+
+<script src="homepage.js" defer></script>
+
 </body>
 </html>

@@ -1,148 +1,413 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Worktales | Webinars</title>
-    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Webinars: Live Sales Sessions &amp; On-Demand Recordings | Worktales</title>
+<meta name="description" content="Worktales webinars: free live sessions on sales skills, careers, and performance, led by people who sell for a living." />
+<link rel="canonical" href="https://worktales.com/webinars" />
+<meta name="theme-color" content="#000000" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Webinars: Live Sales Sessions &amp; On-Demand Recordings | Worktales" />
+<meta property="og:description" content="Free live sessions on sales skills, careers, and performance, led by people who sell for a living." />
+<meta property="og:url" content="https://worktales.com/webinars" />
+<meta property="og:image" content="https://worktales.com/assets/worktales.png" />
+
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="homepage.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="nav container">
-            <div class="nav-logo">
-                <a href="index.html">
-                    <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
-                    <span class="sr-only">Worktales</span>
-                </a>
-            </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu nav-actions">
-                <li><a class="nav-link" href="aboutus.html">About Us</a></li>
-                <li><a class="nav-link" href="insights.html">Insights</a></li>
-                <li><a class="nav-link" href="talent.html">For Talent</a></li>
-                <li><a class="nav-link" href="webinars.html">Webinars</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <section class="insights-hero">
-            <div class="container insights-hero__grid webinar-hero__grid">
-                <div class="insights-hero__text">
-                    <div class="webinar-badges">
-                        <span class="webinar-badge">Free Live Webinar</span>
-                        <span class="webinar-badge">Thu, 20 Aug &middot; 6:30 PM Beirut</span>
-                    </div>
-                    <h1 class="insights-hero__title">
-                        Building Winning<br>
-                        <span class="accent">Sales Teams</span>
-                    </h1>
-                    <p class="insights-hero__lead">
-                        How to hire, develop, and lead a sales team that consistently delivers results. Building a successful sales team requires much more than hiring talented salespeople. Sustainable sales performance comes from selecting the right people, developing their capabilities, creating a balanced team, and providing the leadership and support they need to succeed.
-                    </p>
-                    <a href="#reserve" class="btn btn-primary webinar-hero__cta">Reserve your spot</a>
-                </div>
-                <div class="insights-hero__image webinar-hero__image">
-                    <img src="assets/f.png" alt="Laptop and hands at work">
-                </div>
-            </div>
-        </section>
+<!-- ============================================================
+     HEADER / NAV  (shared with homepage; links point back to index)
+     ============================================================ -->
+<header class="header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <div class="nav-logo">
+      <a href="/" aria-label="Worktales home">
+        <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
+        <span class="sr-only">Worktales</span>
+      </a>
+    </div>
 
-        <section class="webinar section-padding">
-            <div class="container">
-                <div class="webinar-aside">
-                    <div class="webinar-panel">
-                        <h3 class="webinar-panel__title">What to Expect</h3>
-                        <ul class="webinar-panel__list">
-                            <li>A focused webinar that starts and finishes on time.</li>
-                            <li>Practical sales leadership techniques.</li>
-                            <li>Interactive audience polls.</li>
-                            <li>Live exercises.</li>
-                            <li>Live Q&amp;A with Jamal Hassanieh.</li>
-                            <li>A prize for the most engaged participant.</li>
-                        </ul>
-                    </div>
-                    <div class="webinar-panel">
-                        <h3 class="webinar-panel__title">Who Should Attend</h3>
-                        <div class="webinar-pills">
-                            <span>Business Owners</span>
-                            <span>Founders</span>
-                            <span>Sales Leaders</span>
-                            <span>HR Professionals</span>
-                            <span>Business Development Leads</span>
-                        </div>
-                    </div>
-                </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
-                <h2 class="section-title">What You&apos;ll Learn</h2>
-
-                <div class="webinar-cards">
-                    <article class="webinar-card">
-                        <i class="fas fa-circle-check" aria-hidden="true"></i>
-                        <p>Recruit beyond the CV</p>
-                    </article>
-                    <article class="webinar-card">
-                        <i class="fas fa-circle-check" aria-hidden="true"></i>
-                        <p>Identify the qualities that predict sales success</p>
-                    </article>
-                    <article class="webinar-card">
-                        <i class="fas fa-circle-check" aria-hidden="true"></i>
-                        <p>Build balanced teams with complementary strengths</p>
-                    </article>
-                    <article class="webinar-card">
-                        <i class="fas fa-circle-check" aria-hidden="true"></i>
-                        <p>Develop salespeople through effective coaching</p>
-                    </article>
-                    <article class="webinar-card">
-                        <i class="fas fa-circle-check" aria-hidden="true"></i>
-                        <p>Create an environment where sales teams consistently perform</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="reserve" class="webinar-register section-padding">
-            <div class="container">
-                <h2 class="section-title">Reserve Your Spot</h2>
-                <p class="section-subtitle">Seats are limited. Register now to secure yours.</p>
-                <div class="webinar-register__card webinar-register__card--cta">
-                    <ul class="webinar-register__meta">
-                        <li><i class="fas fa-calendar-day" aria-hidden="true"></i> Thursday, 20 August</li>
-                        <li><i class="fas fa-clock" aria-hidden="true"></i> 6:30 PM Beirut &middot; 45 minutes</li>
-                        <li><i class="fas fa-video" aria-hidden="true"></i> Microsoft Teams</li>
-                    </ul>
-                    <a class="btn btn-primary webinar-register__btn" href="https://events.teams.microsoft.com/event/8396b603-d66d-4aaa-8b82-682b7f7d55e7@b9a4cec0-1e53-4f27-98af-07a489150a75?source=copyLinkLegacyShareEventDialog" target="_blank" rel="noopener">
-                        Register on Microsoft Teams
-                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                    </a>
-                    <p class="webinar-register__note">Registration is free. You&apos;ll receive your joining link by email.</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-<!-- Footer -->
-<footer class="footer">
-    <div class="container">
-            <div class="footer-content">
-                <div class="footer-section animate-from-bottom">
-                    <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
-                    <p>&copy; 2026 Worktales. All rights reserved.</p>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/company/worktalesofficial/"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://www.facebook.com/profile.php?id=61585264022723#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/worktales.official?igsh=d3pieW9veHJmMXVx"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
+    <ul class="nav-menu" id="navMenu">
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Businesses <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/diagnose" role="menuitem">
+            <span class="ico"><i class="fas fa-magnifying-glass-chart"></i></span>
+            <span>
+              <span class="label">Diagnose</span>
+              <span class="desc">See what is working, what is not, and where to focus first.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/develop" role="menuitem">
+            <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
+            <span>
+              <span class="label">Develop</span>
+              <span class="desc">Build the strategy, governance, and team to perform.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/deliver" role="menuitem">
+            <span class="ico"><i class="fas fa-graduation-cap"></i></span>
+            <span>
+              <span class="label">Deliver</span>
+              <span class="desc">Develop people, strengthen leadership, sustain performance.</span>
+            </span>
+          </a>
         </div>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Salespeople <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/talent" role="menuitem">
+            <span class="ico"><i class="fas fa-compass"></i></span>
+            <span>
+              <span class="label">Join Talent Pool</span>
+              <span class="desc">Join our sales talent network and get matched to roles.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/webinars" role="menuitem" aria-current="page">
+            <span class="ico"><i class="fas fa-chalkboard-user"></i></span>
+            <span>
+              <span class="label">Webinars</span>
+              <span class="desc">Live sessions on sales skills, careers, and performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="/aboutus">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============================================================
+     PAGE HERO  (featured upcoming webinar)
+     ============================================================ -->
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="page-hero-grid">
+      <div class="page-hero-copy">
+        <div class="eyebrow"><span>Webinars</span></div>
+        <h1>Live sales sessions, <span class="accent">on your calendar.</span></h1>
+        <p class="lede">
+          Free, practical webinars on sales skills, careers, and performance, led by people who sell for a living. Join the next live session to ask your questions in real time.
+        </p>
+        <div class="hero-ctas">
+          <a href="#register" class="btn btn-primary">Reserve your spot <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Featured upcoming webinar. Hardcoded — update the title, date
+           and the Teams link in the #register section together. -->
+      <aside class="hire-card webinar-feature">
+        <div class="hire-card-glow"></div>
+        <div class="hire-card-head">
+          <span class="hire-card-eyebrow">Next live session</span>
+          <span class="hire-card-title">Building Winning Sales Teams</span>
+        </div>
+        <ul class="webinar-facts">
+          <li><i class="fas fa-calendar-day" aria-hidden="true"></i> Thursday, 20 August &middot; 6:30 PM Beirut</li>
+          <li><i class="fas fa-video" aria-hidden="true"></i> Free live webinar on Microsoft Teams</li>
+          <li><i class="fas fa-comments" aria-hidden="true"></i> Live Q&amp;A included</li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="hero-meta hero-proof">
+      <div class="hero-meta-item">
+        <div class="num">Free</div>
+        <div class="lbl">Always free to attend</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">Live Q&amp;A</div>
+        <div class="lbl">Ask the experts directly</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">Online</div>
+        <div class="lbl">Hosted on Microsoft Teams</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT THIS SESSION  (details for the featured webinar)
+     ============================================================ -->
+<section class="individuals audience-zone section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title audience-eyebrow">About this session</div>
+      <h2>Keep creating opportunities <span class="accent">beyond your current market.</span></h2>
+      <p class="pillars-lede">Markets shift, and the salespeople who keep winning are the ones who introduce new ideas, challenge assumptions, and keep creating opportunities. This session is a practical look at how to do exactly that.</p>
+    </div>
+
+    <div class="indiv-grid">
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-list-check"></i></span>
+          <h3 class="indiv-title">What to expect</h3>
+        </div>
+        <ul class="indiv-list">
+          <li>A focused session that starts and finishes on time.</li>
+          <li>Practical insights backed by real examples.</li>
+          <li>Interactive audience polls.</li>
+          <li>A live Q&amp;A with Nadim.</li>
+          <li>A prize for the most engaged participant.</li>
+        </ul>
+      </article>
+
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-users"></i></span>
+          <h3 class="indiv-title">Who it&rsquo;s for</h3>
+        </div>
+        <div class="indiv-pills">
+          <span>Business Owners</span>
+          <span>Founders</span>
+          <span>Sales Leaders</span>
+          <span>Sales Executives</span>
+          <span>Business Development Professionals</span>
+        </div>
+        <p class="indiv-note">Anyone who wants to grow beyond the accounts and markets they already serve.</p>
+      </article>
+
+      <article class="indiv-card indiv-card--wide">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-lightbulb"></i></span>
+          <h3 class="indiv-title">What you&rsquo;ll leave with</h3>
+        </div>
+        <ul class="indiv-list indiv-list--cols">
+          <li>How to spot the limits of relying on existing relationships.</li>
+          <li>How to create new opportunities.</li>
+          <li>How to adapt your approach to new buyers.</li>
+          <li>How to communicate value clearly.</li>
+          <li>The growth mindset that keeps a pipeline full.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REGISTER  (external — Microsoft Teams event page)
+     ============================================================ -->
+<section class="pillars section-padding" id="register">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Reserve your spot</div>
+      <h2>Save your <span class="accent">seat.</span></h2>
+      <p class="pillars-lede">Registration is free and takes a minute. You&rsquo;ll get your joining link by email straight from Microsoft Teams.</p>
+    </div>
+
+    <div class="webinar-cta">
+      <ul class="webinar-cta-meta">
+        <li><i class="fas fa-calendar-day" aria-hidden="true"></i> Thursday, 20 August</li>
+        <li><i class="fas fa-clock" aria-hidden="true"></i> 6:30 PM Beirut &middot; 45 minutes</li>
+        <li><i class="fas fa-video" aria-hidden="true"></i> Microsoft Teams</li>
+      </ul>
+      <a class="btn btn-primary" href="https://events.teams.microsoft.com/event/8396b603-d66d-4aaa-8b82-682b7f7d55e7@b9a4cec0-1e53-4f27-98af-07a489150a75?source=copyLinkLegacyShareEventDialog" target="_blank" rel="noopener">
+        Register on Microsoft Teams <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      <p class="webinar-cta-note">Free to attend. Seats are limited, so the sooner you sign up the better.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PAST SESSIONS — temporarily removed (no recordings yet).
+     Restore by uncommenting and swapping [[C / C]] back to the HTML
+     comment delimiters, then replacing each .video-placeholder with a
+     YouTube embed. Supporting CSS is still in homepage.css.
+     ============================================================
+[[C ============================================================
+     PAST SESSIONS  (YouTube recordings library)
+     ============================================================ C]]
+<section class="individuals section-padding" id="past-sessions">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Past sessions</div>
+      <h2>Missed one? <span class="accent">Watch it right here.</span></h2>
+      <p class="pillars-lede">A growing library of past Worktales sessions, recorded and ready to play. Pick one and dive in.</p>
+    </div>
+
+    [[C ============================================================
+         VIDEO LIBRARY.
+         For each session, replace the .video-placeholder block with a
+         YouTube embed, e.g.:
+         <div class="video-frame">
+           <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                   title="Session title" loading="lazy"
+                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                   allowfullscreen></iframe>
+         </div>
+         ============================================================ C]]
+    <div class="video-grid">
+      <article class="video-card">
+        <div class="video-frame">
+          <div class="video-placeholder" aria-hidden="true"><i class="fab fa-youtube"></i></div>
+        </div>
+        <div class="video-body">
+          <span class="webinar-tag">Recording</span>
+          <h3 class="video-title">Past session title</h3>
+          <p class="video-meta">Date &middot; Online</p>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <div class="video-placeholder" aria-hidden="true"><i class="fab fa-youtube"></i></div>
+        </div>
+        <div class="video-body">
+          <span class="webinar-tag">Recording</span>
+          <h3 class="video-title">Past session title</h3>
+          <p class="video-meta">Date &middot; Online</p>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <div class="video-placeholder" aria-hidden="true"><i class="fab fa-youtube"></i></div>
+        </div>
+        <div class="video-body">
+          <span class="webinar-tag">Recording</span>
+          <h3 class="video-title">Past session title</h3>
+          <p class="video-meta">Date &middot; Online</p>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <div class="video-placeholder" aria-hidden="true"><i class="fab fa-youtube"></i></div>
+        </div>
+        <div class="video-body">
+          <span class="webinar-tag">Recording</span>
+          <h3 class="video-title">Past session title</h3>
+          <p class="video-meta">Date &middot; Online</p>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <div class="video-placeholder" aria-hidden="true"><i class="fab fa-youtube"></i></div>
+        </div>
+        <div class="video-body">
+          <span class="webinar-tag">Recording</span>
+          <h3 class="video-title">Past session title</h3>
+          <p class="video-meta">Date &middot; Online</p>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <div class="video-placeholder" aria-hidden="true"><i class="fab fa-youtube"></i></div>
+        </div>
+        <div class="video-body">
+          <span class="webinar-tag">Recording</span>
+          <h3 class="video-title">Past session title</h3>
+          <p class="video-meta">Date &middot; Online</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+-->
+
+<!-- ============================================================
+     CLOSING CTA
+     ============================================================ -->
+<section class="cta-band">
+  <div class="container">
+    <h2>Don&rsquo;t miss the <span class="accent">next one.</span></h2>
+    <p>
+      Reserve your spot for the upcoming live session. You&rsquo;ll walk away with something you can use on your next call.
+    </p>
+    <div class="btns">
+      <a href="#register" class="btn btn-primary">Reserve your spot <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER  (shared with homepage)
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
+        </div>
+        <p class="tagline">Think Sales. Think Worktales.</p>
+        <p>
+          A sales-focused partner operating as one commercial system: diagnose the sales organization, develop the strategy, governance, and team it needs, and deliver the capability to sustain performance.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Businesses</h4>
+        <ul>
+          <li><a href="/diagnose">Diagnose</a></li>
+          <li><a href="/develop">Develop</a></li>
+          <li><a href="/deliver">Deliver</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Salespeople</h4>
+        <ul>
+          <li><a href="/talent">Join the talent network</a></li>
+          <li><a href="/webinars">Webinars</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/aboutus">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><span><i class="fas fa-map-marker-alt footer-contact-ico"></i> Badaro, Beirut</span></li>
+          <li><a href="mailto:info@worktales.com"><i class="fas fa-envelope footer-contact-ico"></i> info@worktales.com</a></li>
+          <li><a href="tel:+96181850817"><i class="fas fa-phone footer-contact-ico"></i> +961 81 850 817</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Worktales. All rights reserved.</span>
+      <span>Think Sales. Think Worktales.</span>
+    </div>
+  </div>
 </footer>
-<script src="script.js" defer></script>
+
+<script src="homepage.js" defer></script>
+
 </body>
 </html>

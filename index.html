@@ -1,339 +1,493 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Worktales - Your Next Chapter Starts Here</title>
-    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Worktales: Think Sales. Think Worktales.</title>
+<meta name="description" content="Worktales is a sales-exclusive partner operating one commercial system: diagnose the sales organization, develop the strategy, governance, and talent it needs, and deliver the capability to sustain performance." />
+<link rel="canonical" href="https://worktales.com/" />
+<meta name="theme-color" content="#000000" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Worktales: Think Sales. Think Worktales." />
+<meta property="og:description" content="One commercial system: diagnose the sales organization, develop what it needs, deliver the capability to sustain performance." />
+<meta property="og:url" content="https://worktales.com/" />
+<meta property="og:image" content="https://worktales.com/assets/worktales.png" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Worktales: Think Sales. Think Worktales." />
+<meta name="twitter:description" content="One commercial system: diagnose the sales organization, develop what it needs, deliver the capability to sustain performance." />
+<meta name="twitter:image" content="https://worktales.com/assets/worktales.png" />
+
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="homepage.css">
 </head>
 <body>
-    
-    <!-- Header -->
-    <header class="header">
-        <nav class="nav container">
-            <div class="nav-logo">
-                <a href="index.html">
-                    <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
-                    <span class="sr-only">Worktales</span>
-                </a>
-            </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu nav-actions">
-                <li><a class="nav-link" href="aboutus.html">About Us</a></li>
-                <li><a class="nav-link" href="insights.html">Insights</a></li>
-                <li><a class="nav-link" href="talent.html">For Talent</a></li>
-                <li><a class="nav-link" href="webinars.html">Webinars</a></li>
-            </ul>
-        </nav>
-    </header>
 
-   <!-- AI ORB HERO SECTION -->
-<section id="home" class="hero-ai">
-    <canvas id="aiParticles"></canvas>
-
-    <video class="hero-bg-video" autoplay muted loop playsinline>
-        <source src="https://cdn.coverr.co/videos/coverr-the-future-is-now-9734/1080p.mp4" type="video/mp4">
-    </video>
-
-    <div class="hero-overlay"></div>
-
-    <!-- AI ORB -->
-    <div class="ai-orb-container">
-        <div class="ai-orb-core"></div>
-        <div class="ai-orb-ring ring-1"></div>
-        <div class="ai-orb-ring ring-2"></div>
-        <div class="ai-orb-ring ring-3"></div>
+<!-- ============================================================
+     HEADER / NAV
+     ============================================================ -->
+<header class="header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <div class="nav-logo">
+      <a href="#home" aria-label="Worktales home">
+        <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
+        <span class="sr-only">Worktales</span>
+      </a>
     </div>
 
-    <!-- TEXT -->
-    <div class="hero-ai-content">
-        <h1 class="hero-ai-title">
-            <span>Your Next Chapter</span>
-            <span class="highlight">Starts Here</span>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-menu" id="navMenu">
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Businesses <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/diagnose" role="menuitem">
+            <span class="ico"><i class="fas fa-magnifying-glass-chart"></i></span>
+            <span>
+              <span class="label">Diagnose</span>
+              <span class="desc">See what is working, what is not, and where to focus first.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/develop" role="menuitem">
+            <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
+            <span>
+              <span class="label">Develop</span>
+              <span class="desc">Build the strategy, governance, and team to perform.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/deliver" role="menuitem">
+            <span class="ico"><i class="fas fa-graduation-cap"></i></span>
+            <span>
+              <span class="label">Deliver</span>
+              <span class="desc">Develop people, strengthen leadership, sustain performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Salespeople <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/talent" role="menuitem">
+            <span class="ico"><i class="fas fa-compass"></i></span>
+            <span>
+              <span class="label">Join Talent Pool</span>
+              <span class="desc">Join our sales talent network and get matched to roles.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/webinars" role="menuitem">
+            <span class="ico"><i class="fas fa-chalkboard-user"></i></span>
+            <span>
+              <span class="label">Webinars</span>
+              <span class="desc">Live sessions on sales skills, careers, and performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="/aboutus">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          It&rsquo;s not a strategy problem. <span class="em">It&rsquo;s a sales execution problem.</span>
         </h1>
-
-        <p class="hero-ai-subtitle">
-            We help organizations in Lebanon and abroad access the strength of Lebanese talent. Our approach ensures the right person in the right role at the right chapter of their career.
-            <p><strong> Let’s create Worktales worth telling.</strong></p>
-
+        <p class="hero-sub">
+          We help organizations drive better sales performance, with support built around what your business actually needs.
         </p>
 
-            <div class="hero-ai-buttons">
-                <div class="job-tooltip">
-                    <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary">Looking to hire?</a>
-                    <div class="job-tooltip-text">
-                        Start a conversation about building the right team for you.
-                    </div>
-                </div>
-                <div class="job-tooltip job-image-button">
-                    <a href="talent.html" class="job-image-link">Looking for a job?</a>
-                    <div class="job-tooltip-text">
-                        Explore opportunities and join our talent community.
-                    </div>
-                </div>
-            
+        <div class="hero-ctas">
+          <a href="https://scheduler.recruitcrm.io/scheduler?config_id=f7843b29-30e4-4e43-9858-1f6f0a803eeb" class="btn btn-primary">Schedule a Call <i class="fas fa-arrow-right"></i></a>
+          <a href="#how-we-work" class="btn btn-ghost">See How We Work</a>
         </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-orbit outer"></div>
+        <div class="hero-orbit"></div>
+        <div class="hero-orbit inner"></div>
+        <div class="hero-core"></div>
+        <div class="hero-node h1">
+          <span class="hn-word">Diagnose</span>
+          <span class="hn-verb">Assess</span>
+        </div>
+        <div class="hero-node h2">
+          <span class="hn-word">Develop</span>
+          <span class="hn-verb">Build</span>
+        </div>
+        <div class="hero-node h3">
+          <span class="hn-word">Deliver</span>
+          <span class="hn-verb">Sustain</span>
+        </div>
+      </div>
     </div>
 
-    
-</section>
-
-<!-- DIVIDER -->
-<div class="section-divider"></div>
-
-<!-- Services Section -->
-<section id="services" class="services section-padding">
-    <img src="assets/s2.png" alt="" class="service-shape shape-left" aria-hidden="true">
-    <img src="assets/s1.png" alt="" class="service-shape shape-right" aria-hidden="true">
-    <div class="container">
-        <h2 class="section-title animate-from-right">The Worktales Way</h2>
-        <div class="services-intro animate-from-left">
-            <p class="worktales-lead">We work closely with your leadership to understand how your organization operates, how decisions are made, and what success looks like.</p>
-            <p> This understanding shapes how we deliver our services, allowing us to place talent that fits the role, aligns with your culture, and supports your growth strategy.</p>
-        </div>
-
-        <div class="application-process animate-from-left">
-            <ol class="process-stack" role="list">
-                <li class="process-card" style="--index: 1;">
-                    <div class="process-card-body">
-                        
-                        <div class="service-body">
-                            <div class="service-body-left">
-                                <div class="service-icon"><img src="assets/icon 1.png" alt="Recruitment icon"></div>
-                                <h3>Strategic Talent Search</h3>
-                                <p>From sourcing to onboarding, we take ownership of the full hiring journey to ensure talent contributes from day one. Our approach spans all levels, from entry to executive, ensuring each hire is intentional, aligned with your culture, and built to support long term growth.</p>
-                            </div>
-                            <div class="service-features">
-                                <button class="features-toggle" type="button" aria-expanded="false">Key Features</button>
-                                <ul class="feature-list" aria-hidden="true">
-                                    <li>AI assisted sourcing</li>
-                                    <li>Standardized fit assessments</li>
-                                    <li>Role specific hiring workflows</li>
-                                    <li>Coordinated onboarding support</li>
-                                </ul>
-                                <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary service-cta">Start Hiring</a>
-                            </div>
-                        </div>
-                    </div>
-                </li>
-                <li class="process-card" style="--index: 2;">
-                    <div class="process-card-body">
-                        
-                        <div class="service-body">
-                            <div class="service-body-left">
-                                <div class="service-icon"><img src="assets/icon 2.png" alt="Outsourcing icon"></div>
-                                <h3>Remote Talent Hubs</h3>
-                                <p>Lebanon’s talent market offers strong expertise, creativity, and adaptability across functions. By building or outsourcing remote teams here, organizations gain access to high quality capabilities while optimizing costs, enabling smarter scaling and sustainable growth.</p>
-                            </div>
-                            <div class="service-features">
-                                <button class="features-toggle" type="button" aria-expanded="false">Key Features</button>
-                                <ul class="feature-list" aria-hidden="true">
-                                    <li>Dedicated teams exclusive to your business</li>
-                                    <li>Fast integration into your workflows</li>
-                                    <li>Performance managed delivery</li>
-                                    <li>Ongoing operational alignment</li>
-                                </ul>
-                                <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary service-cta">Build Your Team</a>
-                            </div>
-                        </div>
-                    </div>
-                </li>
-                <li class="process-card" style="--index: 3;">
-                    <div class="process-card-body">
-                        
-                        <div class="service-body">
-                            <div class="service-body-left">
-                                <div class="service-icon"><img src="assets/icon 3.png" alt="Employer of Record icon"></div>
-                                <h3>Talent Enablement</h3>
-                                <p>Hiring talent in Lebanon should not require setting up a local entity. As your Employer of Record, Worktales legally employs your team while you remain focused on leading their work, not managing administration.</p>
-                            </div>
-                            <div class="service-features">
-                                <button class="features-toggle" type="button" aria-expanded="false">Key Features</button>
-                                <ul class="feature-list" aria-hidden="true">
-                                    <li>Compliant local employment</li>
-                                    <li>Payroll and benefits handled</li>
-                                    <li>No local entity required</li>
-                                    <li>Fast, smooth onboarding</li>
-                                </ul>
-                                <a href="https://scheduler.recruitcrm.io/scheduler?config_id=7d47f2ee-6221-486e-abdf-6eff839f6ad5" class="btn btn-primary service-cta">Hire in Lebanon</a>
-                            </div>
-                        </div>
-                    </div>
-                </li>
-            </ol>
-            
-        </div>
+    <div class="hero-meta hero-proof">
+      <div class="hero-meta-item">
+        <div class="num">3</div>
+        <div class="lbl">Phases, one commercial system</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">90+</div>
+        <div class="lbl">Criteria assessed first</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">12</div>
+        <div class="lbl">Month improvement roadmap</div>
+      </div>
     </div>
+  </div>
 </section>
 
-
-<!-- DIVIDER -->
-<div class="section-divider"></div>
-
-<!-- Why Lebanon -->
-<section id="why-lebanon" class="why-lebanon section-padding">
-    <div class="container">
-        <div class="cedar-ghost" aria-hidden="true">
-            <img src="assets/cedar.png" alt="">
-        </div>
-
-        <div class="why-lebanon-heading">
-            <h2 class="section-title animate-from-bottom">Why Lebanon</h2>
-            <p class="why-lebanon-subtitle animate-from-bottom">Lebanon offers a unique combination of skill, adaptability, and global mindset. Its talent pool has consistently supported regional and international organizations across industries, delivering high quality work in fast moving and complex environments.</p>
-        </div>
-
-        <div class="why-hex-scene">
-            <div class="why-map-glow"></div>
-            <div class="why-hex-mesh" aria-hidden="true"></div>
-            <div class="why-hex-cluster" aria-hidden="true">
-                <div class="why-hex why-hex-1" data-side="left">
-                    <div class="hex-surface" aria-hidden="true"></div>
-                    <div class="hex-outline" aria-hidden="true"></div>
-                    <span class="why-hex-label">Strong Education</span>
-                    <div class="hex-tooltip hex-tooltip-left">
-                        <ul class="why-tooltip-list">
-                            <li>40+ accredited universities</li>
-                            <li>International degree programs</li>
-                            <li>STEM and business focused</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="why-hex why-hex-2" data-side="left">
-                    <div class="hex-surface" aria-hidden="true"></div>
-                    <div class="hex-outline" aria-hidden="true"></div>
-                    <span class="why-hex-label">Global Client Ready</span>
-                    <div class="hex-tooltip hex-tooltip-left">
-                        <ul class="why-tooltip-list">
-                            <li>Professional English and French</li>
-                            <li>Clear written and verbal skills</li>
-                            <li>Remote work proven</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="why-hex why-hex-3" data-side="right">
-                    <div class="hex-surface" aria-hidden="true"></div>
-                    <div class="hex-outline" aria-hidden="true"></div>
-                    <span class="why-hex-label">International Exposure</span>
-                    <div class="hex-tooltip hex-tooltip-right">
-                        <ul class="why-tooltip-list">
-                            <li>Experience with global teams</li>
-                            <li>Familiar with international standards</li>
-                            <li>Familiar with system and operations</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="why-hex why-hex-4" data-side="right">
-                    <div class="hex-surface" aria-hidden="true"></div>
-                    <div class="hex-outline" aria-hidden="true"></div>
-                    <span class="why-hex-label">Cost Efficient Talent</span>
-                    <div class="hex-tooltip hex-tooltip-right">
-                        <ul class="why-tooltip-list">
-                            <li>Competitive salary benchmarks</li>
-                            <li>Lower operating costs</li>
-                            <li>High value delivery</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="why-map">
-                <img src="assets/lebanon.png" alt="Map of Lebanon">
-            </div>
-
-        </div>
+<!-- ============================================================
+     HOW WE WORK: diagnostic-first framing (sets up the three phases)
+     ============================================================ -->
+<section class="whyb section-padding" id="how-we-work">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">How we work</div>
+      <h2>One system. <span class="accent">Three phases.</span></h2>
+      <p class="pillars-lede">Clients engage at the phase most relevant to their situation. We always recommend you start with the Diagnostic. It determines what Develop and Deliver should contain.</p>
     </div>
+
+    <div class="adv-grid">
+      <div class="adv-item">
+        <span class="adv-ico" aria-hidden="true"><i class="fas fa-magnifying-glass-chart"></i></span>
+        <h3>The Diagnostic comes first</h3>
+        <p>Understand your sales organization before investing in change.</p>
+      </div>
+      <div class="adv-item">
+        <span class="adv-ico" aria-hidden="true"><i class="fas fa-list-check"></i></span>
+        <h3>Findings set the sequence</h3>
+        <p>Scorecard findings determine what Develop and Deliver should contain.</p>
+      </div>
+      <div class="adv-item">
+        <span class="adv-ico" aria-hidden="true"><i class="fas fa-circle-nodes"></i></span>
+        <h3>One commercial system</h3>
+        <p>Phases are sequenced to findings, not sold separately.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
- <section id="contact" class="contact section-padding">
-        <div class="container">
-            <h2 class="section-title contact-heading animate-from-bottom">Let’s write your next worktale</h2>
-            <div class="contact-card">
-                <div class="contact-info-pane animate-from-left">
-                    <h3>Contact Information</h3>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <p>Georges Katroux Street, Badaro Beirut, Lebanon</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <p>info@worktales.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <p>+961 81 850 817</p>
-                        </div>
-                    </div>
-                    <div class="contact-shapes">
-                        <img src="assets/c.png" alt="" aria-hidden="true">
-                    </div>
-                </div>
-                <div class="contact-form-pane animate-from-right">
-                    <h3>Send us a Message</h3>
-                    <form class="contact-form">
-                        <div class="contact-row">
-                            <div class="form-group">
-                                <label for="name" class="sr-only">Full Name</label>
-                                <input type="text" id="name" name="name" placeholder="Full Name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email" class="sr-only">Email Address</label>
-                                <input type="email" id="email" name="email" placeholder="Email Address" required>
-                            </div>
-                        </div>
-                            <div class="form-group">
-                                <label for="subject" class="sr-only">Subject</label>
-                                <select id="subject" name="subject" required>
-                                    <option value="">Subject</option>
-                                    <option value="network">Talent hiring inquiry</option>
-                                    <option value="roles">Remote team setup</option>
-                                    <option value="general">Employment and compliance</option>
-                                    <option value="partnership">Partnership opportunity</option>
-                                    <option value="pricing">Talent community registration</option>
-                                    <option value="sourcing">Other</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="message" class="sr-only">Message</label>
-                                <textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
-                            </div>
-                        <button type="submit" class="btn btn-primary contact-submit">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- ============================================================
+     THREE-PILLAR SERVICES OVERVIEW
+     ============================================================ -->
+<section class="pillars audience-zone section-padding" id="services">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title audience-eyebrow">For businesses</div>
+      <h2>Whatever your sales organization needs, <span class="accent">we&rsquo;re ready to help.</span></h2>
+      <p class="pillars-lede">We diagnose, build, and deliver the support that&rsquo;s right for your business.</p>
+    </div>
 
-<!-- Footer -->
+    <div class="pillar-grid">
+      <article class="pillar-card">
+        <div class="pillar-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-magnifying-glass-chart"></i></span>
+          <div class="pillar-heading">
+            <h3 class="pillar-name"><span class="pillar-num">01 /</span> Diagnose</h3>
+            <div class="pillar-subtitle">The Sales Excellence Diagnostic&trade;</div>
+          </div>
+        </div>
+        <p class="pillar-desc">
+          A structured assessment that shows you what is working well, what is not, and where to focus first. The Diagnostic Framework&trade; measures 90+ criteria across performance, process, and people.
+        </p>
+        <ul class="pillar-features">
+          <li>Sales Excellence Scorecard&trade;</li>
+          <li>Prioritized improvement roadmap</li>
+          <li>Insights Discovery&reg; personal profiles</li>
+          <li>Executive presentation to leadership</li>
+        </ul>
+        <a href="/diagnose" class="pillar-link">Explore Diagnose <i class="fas fa-arrow-right"></i></a>
+      </article>
+
+      <article class="pillar-card">
+        <div class="pillar-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-screwdriver-wrench"></i></span>
+          <div class="pillar-heading">
+            <h3 class="pillar-name"><span class="pillar-num">02 /</span> Develop</h3>
+            <div class="pillar-subtitle">Strategy, governance, and talent</div>
+          </div>
+        </div>
+        <p class="pillar-desc">
+          Build the foundations for long-term sales success. We develop the strategy, governance, and team your sales organization needs to perform, sequenced to what the Diagnostic finds.
+        </p>
+        <ul class="pillar-features">
+          <li>Strategy Development</li>
+          <li>Talent Acquisition</li>
+          <li>Sales Governance Design</li>
+          <li>Sequenced to Scorecard findings</li>
+        </ul>
+        <a href="/develop" class="pillar-link">Explore Develop <i class="fas fa-arrow-right"></i></a>
+      </article>
+
+      <article class="pillar-card">
+        <div class="pillar-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+          <div class="pillar-heading">
+            <h3 class="pillar-name"><span class="pillar-num">03 /</span> Deliver</h3>
+            <div class="pillar-subtitle">Training and leadership development</div>
+          </div>
+        </div>
+        <p class="pillar-desc">
+          Develop people, strengthen leadership, and build high-performing sales teams. Three practical programs delivered in line with diagnostic findings and commercial priorities.
+        </p>
+        <ul class="pillar-features">
+          <li>Sales Effectiveness Training</li>
+          <li>Sales Excellence Training</li>
+          <li>Leadership Excellence Training</li>
+          <li>Tailored through Insights Discovery&reg;</li>
+        </ul>
+        <a href="/deliver" class="pillar-link">Explore Deliver <i class="fas fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOR INDIVIDUALS: talent pool + webinars
+     ============================================================ -->
+<section class="individuals audience-zone section-padding" id="individuals">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title audience-eyebrow">For salespeople</div>
+      <h2>Building a sales career? <span class="accent">Start with us.</span></h2>
+    </div>
+
+    <div class="indiv-grid">
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-compass"></i></span>
+          <h3 class="indiv-title">Join our sales talent network</h3>
+        </div>
+        <p class="indiv-desc">
+          Looking for your next sales role? Join the Worktales sales talent network and we&rsquo;ll match you with opportunities as they open, from dedicated remote teams to senior commercial roles across the region and beyond.
+        </p>
+        <div class="indiv-ctas">
+          <a href="https://recruitcrm.io/talent_pool_submission/Worktales" class="btn btn-primary" target="_blank" rel="noopener">Join the talent network <i class="fas fa-arrow-right"></i></a>
+          <a href="https://recruitcrm.io/jobs/Worktales_jobs" class="btn btn-ghost" target="_blank" rel="noopener">View open roles</a>
+        </div>
+      </article>
+
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-chalkboard-user"></i></span>
+          <h3 class="indiv-title">Learn with our webinars</h3>
+        </div>
+        <p class="indiv-desc">
+          Live sessions on sales skills, careers, and performance: practical, interactive, and free to attend. Register for an upcoming session below.
+        </p>
+        <a href="/webinars" class="btn-link">See upcoming webinars <i class="fas fa-arrow-right"></i></a>
+      </article>
+    </div>
+
+    <!-- Next live webinar. Hardcoded — keep in sync with the hero card
+         and the Teams link on webinars.html. Between sessions, swap the
+         copy for the no-session state. (The past-sessions library on
+         webinars.html is commented out until recordings exist.) -->
+    <div class="webinars" id="webinars">
+      <div class="webinars-head">
+        <div>
+          <div class="section-title">Next live webinar</div>
+          <h3>Sessions worth your time.</h3>
+        </div>
+        <a href="/webinars" class="btn-link">See all webinars <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <article class="webinar-banner">
+        <div class="webinar-banner-date">
+          <span class="webinar-month">AUG</span>
+          <span class="webinar-day">20</span>
+        </div>
+        <div class="webinar-banner-body">
+          <span class="webinar-tag">Free live webinar</span>
+          <h4 class="webinar-banner-title">Building Winning Sales Teams</h4>
+          <p class="webinar-banner-meta">Thursday, 20 August &middot; 6:30 PM Beirut &middot; 45 minutes on Microsoft Teams</p>
+        </div>
+        <div class="webinar-banner-actions">
+          <a class="btn btn-primary" href="https://events.teams.microsoft.com/event/8396b603-d66d-4aaa-8b82-682b7f7d55e7@b9a4cec0-1e53-4f27-98af-07a489150a75?source=copyLinkLegacyShareEventDialog" target="_blank" rel="noopener">
+            Register free <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CLOSING CTA
+     ============================================================ -->
+<section class="cta-band" id="contact">
+  <div class="container">
+    <h2>Let&rsquo;s write your next <span class="accent">worktale</span>.</h2>
+
+
+    <div class="contact-card">
+      <!-- Left: contact information -->
+      <aside class="contact-info">
+        <span class="contact-eyebrow">Reach us directly</span>
+        <h3 class="contact-info-title">Contact Information</h3>
+
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span class="contact-ico" aria-hidden="true"><i class="fas fa-location-dot"></i></span>
+            <div class="contact-item-body">
+              <span class="contact-item-label">Visit</span>
+              <a href="https://maps.google.com/?q=Georges+Katroux+Street+Badaro+Beirut" target="_blank" rel="noopener">Badaro, Beirut</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-ico" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+            <div class="contact-item-body">
+              <span class="contact-item-label">Email</span>
+              <a href="mailto:info@worktales.com">info@worktales.com</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-ico" aria-hidden="true"><i class="fas fa-phone"></i></span>
+            <div class="contact-item-body">
+              <span class="contact-item-label">Call</span>
+              <a href="tel:+96181850817">+961 81 850 817</a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- decorative geometric monogram -->
+        <svg class="contact-deco" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+          <path d="M2 118V40a38 38 0 0 1 38-38h40" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M40 118V78a38 38 0 0 1 38-38h0" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M78 118a38 38 0 0 0 38-38 38 38 0 0 1 38-38" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="154" cy="42" r="3.5" fill="currentColor"/>
+          <path d="M116 118V96M154 118V80M192 118V58a38 38 0 0 1 26-37" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+      </aside>
+
+      <!-- Right: message form -->
+      <div class="contact-panel">
+        <h3 class="contact-panel-title">Send us a <span class="accent">message</span></h3>
+        <p class="contact-panel-sub">We typically reply within one business day.</p>
+
+        <form class="contact-form" novalidate>
+          <div class="contact-row">
+            <div class="form-group">
+              <label for="name" class="sr-only">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="sr-only">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Email Address" required>
+            </div>
+          </div>
+          <div class="form-group form-select">
+            <label for="subject" class="sr-only">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Subject</option>
+              <option value="diagnose">Sales Excellence Diagnostic (Diagnose)</option>
+              <option value="develop">Strategy, governance, and talent (Develop)</option>
+              <option value="deliver">Training and development (Deliver)</option>
+              <option value="talent">Join the sales talent network</option>
+              <option value="partnership">Partnership opportunity</option>
+              <option value="general">Other</option>
+            </select>
+            <i class="fas fa-chevron-down form-select-chev" aria-hidden="true"></i>
+          </div>
+          <div class="form-group">
+            <label for="message" class="sr-only">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary contact-submit">Send Message <i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
 <footer class="footer">
-    <div class="container">
-            <div class="footer-content">
-                <div class="footer-section animate-from-bottom">
-                    <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
-                    <p>&copy; 2026 Worktales. All rights reserved.</p>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/company/worktalesofficial/"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://www.facebook.com/profile.php?id=61585264022723#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/worktales.official?igsh=d3pieW9veHJmMXVx"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                
-                
-                
-            </div>
-            
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
         </div>
+        <p class="tagline">Think Sales. Think Worktales.</p>
+        <p>
+          A sales-focused partner operating as one commercial system: diagnose the sales organization, develop the strategy, governance, and team it needs, and deliver the capability to sustain performance.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Businesses</h4>
+        <ul>
+          <li><a href="/diagnose">Diagnose</a></li>
+          <li><a href="/develop">Develop</a></li>
+          <li><a href="/deliver">Deliver</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Salespeople</h4>
+        <ul>
+          <li><a href="/talent">Join the talent network</a></li>
+          <li><a href="/webinars">Webinars</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/aboutus">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><span><i class="fas fa-map-marker-alt footer-contact-ico"></i> Badaro, Beirut</span></li>
+          <li><a href="mailto:info@worktales.com"><i class="fas fa-envelope footer-contact-ico"></i> info@worktales.com</a></li>
+          <li><a href="tel:+96181850817"><i class="fas fa-phone footer-contact-ico"></i> +961 81 850 817</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Worktales. All rights reserved.</span>
+      <span>Think Sales. Think Worktales.</span>
+    </div>
+  </div>
 </footer>
 
-<script src="script.js" defer></script>
+<script src="homepage.js" defer></script>
+
 </body>
 </html>

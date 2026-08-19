@@ -1,186 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Worktales | For Talent</title>
-    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sales Talent Pool: Join Our Sales Talent Network | Worktales</title>
+<meta name="description" content="Join the Worktales sales talent network. We match salespeople with roles where they're set up to win, from dedicated remote teams to senior commercial roles across the region and beyond, often before they're public." />
+<link rel="canonical" href="https://worktales.com/talent" />
+<meta name="theme-color" content="#000000" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Sales Talent Pool: Join Our Sales Talent Network | Worktales" />
+<meta property="og:description" content="Join the Worktales sales talent network and get matched to sales roles where you're set up to win, often before they're widely advertised." />
+<meta property="og:url" content="https://worktales.com/talent" />
+<meta property="og:image" content="https://worktales.com/assets/worktales.png" />
+
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="homepage.css">
 </head>
 <body>
 
-    <header class="header">
-        <nav class="nav container">
-            <div class="nav-logo">
-                <a href="index.html">
-                    <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
-                    <span class="sr-only">Worktales</span>
-                </a>
-            </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu nav-actions">
-                <li><a class="nav-link" href="aboutus.html">About Us</a></li>
-                <li><a class="nav-link" href="insights.html">Insights</a></li>
-                <li><a class="nav-link" href="talent.html">For Talent</a></li>
-                <li><a class="nav-link" href="webinars.html">Webinars</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- ============================================================
+     HEADER / NAV  (shared with homepage; links point back to index)
+     ============================================================ -->
+<header class="header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <div class="nav-logo">
+      <a href="/" aria-label="Worktales home">
+        <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
+        <span class="sr-only">Worktales</span>
+      </a>
+    </div>
 
-    <section id="home" class="talent-hero">
-        <div class="talent-hero__glow"></div>
-        <img src="assets/g.png" alt="" class="talent-hero__shape" aria-hidden="true">
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
-        <div class="container talent-hero__content">
-            <div class="talent-hero__copy">
-                <h1 class="talent-hero__title">
-                    <span>BUILD A&nbsp;CAREER</span>
-                    <span class="highlight">WORTH TELLING</span>
-                </h1>
-            </div>
-            <div class="talent-hero__image">
-                <picture>
-                    <source srcset="assets/brief2.png" media="(max-width: 576px)">
-                    <img src="assets/brief.png" alt="Professional carrying a briefcase" loading="lazy">
-                </picture>
-            </div>
+    <ul class="nav-menu" id="navMenu">
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Businesses <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/diagnose" role="menuitem">
+            <span class="ico"><i class="fas fa-magnifying-glass-chart"></i></span>
+            <span>
+              <span class="label">Diagnose</span>
+              <span class="desc">See what is working, what is not, and where to focus first.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/develop" role="menuitem">
+            <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
+            <span>
+              <span class="label">Develop</span>
+              <span class="desc">Build the strategy, governance, and team to perform.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/deliver" role="menuitem">
+            <span class="ico"><i class="fas fa-graduation-cap"></i></span>
+            <span>
+              <span class="label">Deliver</span>
+              <span class="desc">Develop people, strengthen leadership, sustain performance.</span>
+            </span>
+          </a>
         </div>
-
-        <div class="container talent-hero__actions">
-            <article class="hero-action-card">
-                <h3>Join the Worktales Talent Network</h3>
-                <p>Stay connected to opportunities that align with your trajectory and timing.</p>
-                <ul>
-                    <li>Regular check-ins so we always understand your preferences.</li>
-                    <li>Introductions to teams that value context and culture.</li>
-                    <li>Visibility on roles before they are widely published.</li>
-                </ul>
-                <a href="https://recruitcrm.io/talent_pool_submission/Worktales" class="cta-primary">Submit your profile here</a>
-                <small>Prefer email? Send your CV to connect@worktales.com</small>
-            </article>
-
-            <article class="hero-action-card">
-                <h3>Explore Open Roles</h3>
-                <p>View and apply to active positions from Worktales partner organizations.</p>
-                <ul>
-                    <li>Transparent briefs about the role, team, and expectations.</li>
-                    <li>Guidance on how to present the chapters of your experience.</li>
-                    <li>Direct connection to our CRM so your application never disappears.</li>
-                </ul>
-                <a href="https://recruitcrm.io/jobs/Worktales_jobs" class="cta-primary">Explore open roles</a>
-                <small>Browse live roles and apply directly.</small>
-            </article>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Salespeople <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/talent" role="menuitem">
+            <span class="ico"><i class="fas fa-compass"></i></span>
+            <span>
+              <span class="label">Join Talent Pool</span>
+              <span class="desc">Join our sales talent network and get matched to roles.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/webinars" role="menuitem">
+            <span class="ico"><i class="fas fa-chalkboard-user"></i></span>
+            <span>
+              <span class="label">Webinars</span>
+              <span class="desc">Live sessions on sales skills, careers, and performance.</span>
+            </span>
+          </a>
         </div>
-    </section>
+      </li>
+      <li><a class="nav-link" href="/aboutus">About</a></li>
+    </ul>
+  </nav>
+</header>
 
-    
-
-
-    <div class="section-divider"></div>
-
-    <section id="talent-process" class="section-padding">
-        <div class="container">
-            <h2 class="section-title">What Happens After You Apply</h2>
-            <p class="section-subtitle">We ensure full transparency throughout the hiring process, from initial engagement to final offer.</p>
-            <div class="process-flow-image">
-                <picture>
-                    <source srcset="assets/flow2.png" media="(max-width: 576px)">
-                    <img src="assets/flow.png" alt="Application process flow" style="width:100%;height:auto;display:block;">
-                </picture>
-            </div>
+<!-- ============================================================
+     PAGE HERO
+     ============================================================ -->
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="page-hero-grid">
+      <div class="page-hero-copy">
+        <div class="eyebrow"><span>For salespeople</span></div>
+        <h1>Build a sales career <span class="accent">worth telling.</span></h1>
+        <p class="lede">
+          Join the Worktales sales talent network. We match salespeople with roles where they&rsquo;re set up to win, from dedicated remote teams to senior commercial roles across the region and beyond. Tell us what you&rsquo;re looking for, and we&rsquo;ll bring you the opportunities, often before they&rsquo;re public.
+        </p>
+        <div class="hero-ctas">
+          <a href="mailto:info@worktales.com?subject=Join%20the%20Worktales%20sales%20talent%20network&body=Hi%20Worktales%20team%2C%0D%0A%0D%0AI%27d%20like%20to%20join%20your%20sales%20talent%20network.%20A%20bit%20about%20me%3A%0D%0A%0D%0A-%20Current%20role%20%2F%20title%3A%0D%0A-%20Years%20in%20sales%3A%0D%0A-%20Location%20%26%20remote%20preference%3A%0D%0A-%20The%20kind%20of%20role%20I%27m%20looking%20for%3A%0D%0A%0D%0A%28Please%20attach%20your%20CV%20before%20sending.%29%0D%0A%0D%0AThanks%21" class="btn btn-primary">Submit your profile <i class="fas fa-arrow-right"></i></a>
+          <!-- label is updated with the live role count by homepage.js -->
+          <a href="#roles" class="btn btn-ghost" id="rolesCountCta">View open roles</a>
         </div>
-    </section>
+      </div>
 
-    
- <section id="contact" class="contact section-padding">
-        <div class="container">
-            <h2 class="section-title contact-heading animate-from-bottom">Let's Write Your Next Worktale</h2>
-            <div class="contact-card">
-                <div class="contact-info-pane animate-from-left">
-                    <h3>Contact Information</h3>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <p>Georges Katroux Street, Badaro Beirut, Lebanon</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <p>info@worktales.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <p>+961 81 850 817</p>
-                        </div>
-                    </div>
-                    <div class="contact-shapes">
-                        <img src="assets/c.png" alt="" aria-hidden="true">
-                    </div>
-                </div>
-                <div class="contact-form-pane animate-from-right">
-                    <h3>Send us a Message</h3>
-                    <form class="contact-form">
-                        <div class="contact-row">
-                            <div class="form-group">
-                                <label for="name" class="sr-only">Full Name</label>
-                                <input type="text" id="name" name="name" placeholder="Full Name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email" class="sr-only">Email Address</label>
-                                <input type="email" id="email" name="email" placeholder="Email Address" required>
-                            </div>
-                        </div>
-                            <div class="form-group">
-                                <label for="subject" class="sr-only">Subject</label>
-                                <select id="subject" name="subject" required>
-                                    <option value="">Subject</option>
-                                    <option value="network">Talent hiring inquiry</option>
-                                    <option value="roles">Remote team setup</option>
-                                    <option value="general">Employment and compliance</option>
-                                    <option value="partnership">Partnership opportunity</option>
-                                    <option value="pricing">Talent community registration</option>
-                                    <option value="sourcing">Other</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="message" class="sr-only">Message</label>
-                                <textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
-                            </div>
-                        <button type="submit" class="btn btn-primary contact-submit">Send Message</button>
-                    </form>
-                </div>
-            </div>
+      <aside class="hire-card" aria-hidden="true">
+        <div class="hire-card-glow"></div>
+        <div class="hire-card-head">
+          <span class="hire-card-eyebrow">How it works</span>
+          <span class="hire-card-title">From hello to your next role</span>
         </div>
-    </section>
+        <div class="wtway">
+          <span class="wtway-rail"></span>
+          <span class="wtway-comet"></span>
+          <ol class="wtway-steps">
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-paper-plane"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">01 /</span> Connect</span>
+                <span class="wtway-note">Send us your profile &amp; CV</span>
+              </span>
+            </li>
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-comments"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">02 /</span> Conversation</span>
+                <span class="wtway-note">A real talk about your experience &amp; goals</span>
+              </span>
+            </li>
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-bullseye"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">03 /</span> Match</span>
+                <span class="wtway-note">Roles where you&rsquo;re set up to perform</span>
+              </span>
+            </li>
+            <li class="wtway-step">
+              <span class="wtway-node"><i class="fas fa-handshake-angle"></i></span>
+              <span class="wtway-body">
+                <span class="wtway-name"><span class="wtway-num">04 /</span> Introduce</span>
+                <span class="wtway-note">We introduce you &amp; guide you to offer</span>
+              </span>
+            </li>
+          </ol>
+        </div>
+      </aside>
+    </div>
 
-<!-- Footer -->
+    <div class="hero-meta hero-proof">
+      <div class="hero-meta-item">
+        <div class="num">1,000+</div>
+        <div class="lbl">In our sales talent network</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">Free</div>
+        <div class="lbl">Always free for candidates</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">Remote + on-site</div>
+        <div class="lbl">Roles across the region &amp; beyond</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OPEN ROLES  (live roles fetched from /jobs.json)
+     ============================================================ -->
+<section class="pillars section-padding" id="roles">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Open roles</div>
+      <h2>Explore <span class="accent">live opportunities.</span></h2>
+      <p class="pillars-lede">Current sales roles from the organizations we partner with. See one that fits? Apply directly, or join the network and we&rsquo;ll keep matching you as new roles open.</p>
+    </div>
+
+    <!-- ============================================================
+         Roles are fetched from /jobs.json and rendered by homepage.js.
+         In production that path is the Cloudflare Pages Function
+         (functions/jobs.json.js) serving Recruit CRM live; locally it
+         is the committed jobs.json snapshot.
+         ============================================================ -->
+    <div class="roles-list" id="rolesList" aria-live="polite" aria-busy="true">
+      <div class="roles-embed-placeholder">
+        <p>Loading open roles&hellip;</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY JOIN: what being in the network gets you
+     ============================================================ -->
+<section class="individuals audience-zone section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title audience-eyebrow">Why join</div>
+      <h2>More than a CV in a database. <span class="accent">A team in your corner.</span></h2>
+      <p class="pillars-lede">We get to know salespeople, not just their CVs, so when the right role opens we already know it&rsquo;s right for you.</p>
+    </div>
+
+    <div class="indiv-grid">
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-headset"></i></span>
+          <h3 class="indiv-title">We stay in touch</h3>
+        </div>
+        <p class="indiv-desc">
+          Regular check-ins so we always understand what you&rsquo;re looking for, your strengths, your goals, and the kind of team you want to be part of.
+        </p>
+      </article>
+
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-unlock-keyhole"></i></span>
+          <h3 class="indiv-title">Roles before they&rsquo;re public</h3>
+        </div>
+        <p class="indiv-desc">
+          Early visibility on opportunities from our partner organizations, often before they&rsquo;re widely advertised, with a transparent brief on the role, team, and expectations.
+        </p>
+      </article>
+
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-handshake"></i></span>
+          <h3 class="indiv-title">Introductions that fit</h3>
+        </div>
+        <p class="indiv-desc">
+          Introductions to teams that value context and culture, not just a CV, plus guidance on how to present the chapters of your experience.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CLOSING CTA
+     ============================================================ -->
+<section class="cta-band">
+  <div class="container">
+    <h2>Ready for a sales role <span class="accent">worth telling?</span></h2>
+    <p>
+      Send us your profile and CV. We&rsquo;ll get to know what you&rsquo;re after, then bring you the opportunities, with a real team behind you the whole way.
+    </p>
+    <div class="btns">
+      <a href="mailto:info@worktales.com?subject=Join%20the%20Worktales%20sales%20talent%20network&body=Hi%20Worktales%20team%2C%0D%0A%0D%0AI%27d%20like%20to%20join%20your%20sales%20talent%20network.%20A%20bit%20about%20me%3A%0D%0A%0D%0A-%20Current%20role%20%2F%20title%3A%0D%0A-%20Years%20in%20sales%3A%0D%0A-%20Location%20%26%20remote%20preference%3A%0D%0A-%20The%20kind%20of%20role%20I%27m%20looking%20for%3A%0D%0A%0D%0A%28Please%20attach%20your%20CV%20before%20sending.%29%0D%0A%0D%0AThanks%21" class="btn btn-primary">Submit your profile <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER  (shared with homepage)
+     ============================================================ -->
 <footer class="footer">
-    <div class="container">
-            <div class="footer-content">
-                <div class="footer-section animate-from-bottom">
-                    <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
-                    <p>&copy; 2026 Worktales. All rights reserved.</p>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/company/worktalesofficial/"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://www.facebook.com/profile.php?id=61585264022723#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/worktales.official?igsh=d3pieW9veHJmMXVx"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                
-                
-                
-            </div>
-            
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
         </div>
+        <p class="tagline">Think Sales. Think Worktales.</p>
+        <p>
+          A sales-focused partner operating as one commercial system: diagnose the sales organization, develop the strategy, governance, and team it needs, and deliver the capability to sustain performance.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Businesses</h4>
+        <ul>
+          <li><a href="/diagnose">Diagnose</a></li>
+          <li><a href="/develop">Develop</a></li>
+          <li><a href="/deliver">Deliver</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Salespeople</h4>
+        <ul>
+          <li><a href="/talent">Join the talent network</a></li>
+          <li><a href="/webinars">Webinars</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/aboutus">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><span><i class="fas fa-map-marker-alt footer-contact-ico"></i> Badaro, Beirut</span></li>
+          <li><a href="mailto:info@worktales.com"><i class="fas fa-envelope footer-contact-ico"></i> info@worktales.com</a></li>
+          <li><a href="tel:+96181850817"><i class="fas fa-phone footer-contact-ico"></i> +961 81 850 817</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Worktales. All rights reserved.</span>
+      <span>Think Sales. Think Worktales.</span>
+    </div>
+  </div>
 </footer>
-    <script src="script.js" defer></script>
+
+<script src="homepage.js" defer></script>
+
 </body>
 </html>
