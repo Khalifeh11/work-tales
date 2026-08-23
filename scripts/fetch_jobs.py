@@ -8,10 +8,8 @@ committed jobs.json is the local-preview stand-in and the fallback the
 function serves if the API is unreachable. Keep the slim() shape here in
 sync with functions/jobs.json.js.
 
-Webinars are jobs whose hiring pipeline is "Training and Development"
-(pipeline id 5115); real roles are everything else. The site filters on
-the pipeline_id in jobs.json, so if the client ever recreates that
-pipeline in Recruit CRM the id below must be updated to match.
+Every open job is a role — webinars are linked manually on the site,
+not driven by CRM jobs, so the site no longer filters on pipeline_id.
 """
 
 import html

@@ -5,10 +5,9 @@
 // for local preview, where Functions don't run); if the Recruit CRM API
 // is unreachable, this falls back to serving that static copy.
 //
-// Webinars are jobs on the "Training and Development" hiring pipeline
-// (id 5115) — the pages filter on pipeline_id client-side, see
-// homepage.js. Uses the same RECRUITCRM_API_TOKEN env var as
-// /api/register.
+// Every open job is a role — webinars are linked manually, not driven
+// by CRM jobs (see homepage.js). Uses the same RECRUITCRM_API_TOKEN
+// env var as /api/register.
 
 const API_BASE = "https://api.recruitcrm.io/v1";
 const CACHE_SECONDS = 300;

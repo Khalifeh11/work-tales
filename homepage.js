@@ -97,11 +97,11 @@ if (contactForm) {
 
 // Open roles (talent.html) — rendered from /jobs.json
 // In production that path is the Cloudflare Pages Function serving Recruit CRM
-// live; locally it falls back to the committed jobs.json snapshot. Webinars
-// live on the "Training and Development" pipeline and are excluded here.
+// live; locally it falls back to the committed jobs.json snapshot. Every open
+// job shows here — webinars are linked manually, not driven by CRM jobs, so
+// any webinar created as an Open job in the CRM would appear as a role.
 const rolesList = document.getElementById('rolesList');
 if (rolesList) {
-  const WEBINAR_PIPELINE_ID = 5115;
   const JOBS_BOARD_URL = 'https://recruitcrm.io/jobs/Worktales_jobs';
 
   const esc = (value) =>
@@ -151,9 +151,7 @@ if (rolesList) {
       return res.json();
     })
     .then((data) => {
-      const roles = (data.jobs || []).filter(
-        (job) => job.pipeline_id !== WEBINAR_PIPELINE_ID && job.status_id === 1
-      );
+      const roles = (data.jobs || []).filter((job) => job.status_id === 1);
       rolesList.innerHTML = roles.length
         ? `<div class="roles-grid">${roles.map(card).join('')}</div>`
         : notice('No roles are open right now. Join the network and we&rsquo;ll reach out as soon as one fits.');
