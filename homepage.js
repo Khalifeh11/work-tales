@@ -64,7 +64,7 @@ navMenu.querySelectorAll('a.nav-link').forEach(a => {
 });
 
 // Contact form → build a mailto draft (no backend)
-const contactForm = document.querySelector('.contact-form');
+const contactForm = document.querySelector('.contact-form:not([data-profile])');
 if (contactForm) {
   contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -171,3 +171,56 @@ if (rolesList) {
 }
 
 
+
+// Talent page → profile submission via /api/profile (Cloudflare Pages Function → Recruit CRM)
+const profileForm = document.querySelector('form[data-profile]');
+if (profileForm) {
+  const statusEl = profileForm.querySelector('.form-status');
+  const submitBtn = profileForm.querySelector('button[type="submit"]');
+  const fileInput = profileForm.elements.resume;
+  const fileField = profileForm.querySelector('.file-field');
+  const fileLabel = profileForm.querySelector('.file-field-label');
+  const MAX_CV_BYTES = 5 * 1024 * 1024;
+
+  const setStatus = (message, kind) => {
+    statusEl.textContent = message;
+    statusEl.className = `form-status ${kind}`;
+    statusEl.hidden = false;
+  };
+
+  fileInput.addEventListener('change', () => {
+    const file = fileInput.files[0];
+    fileLabel.textContent = file ? file.name : fileLabel.dataset.default;
+    fileField.classList.toggle('has-file', !!file);
+  });
+
+  profileForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const { first_name, last_name, email } = profileForm.elements;
+    if (!first_name.value.trim() || !last_name.value.trim() || !email.value.trim()) {
+      return setStatus('Please fill in your first name, last name, and email.', 'error');
+    }
+    const file = fileInput.files[0];
+    if (!file) return setStatus('Please attach your CV.', 'error');
+    if (file.size > MAX_CV_BYTES) return setStatus('Your CV must be under 5 MB.', 'error');
+
+    submitBtn.disabled = true;
+    const originalLabel = submitBtn.innerHTML;
+    submitBtn.textContent = 'Sending…';
+    try {
+      const res = await fetch('/api/profile', { method: 'POST', body: new FormData(profileForm) });
+      const out = await res.json().catch(() => ({}));
+      if (res.ok && out.ok) {
+        profileForm.querySelectorAll('.contact-row, .form-group, button').forEach((el) => (el.hidden = true));
+        setStatus('Thanks — your profile is in. Someone from the Worktales team will be in touch.', 'success');
+        return;
+      }
+      setStatus(out.error || 'Something went wrong. Please try again, or email us at info@worktales.com.', 'error');
+    } catch {
+      setStatus('Network error — please check your connection and try again.', 'error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalLabel;
+    }
+  });
+}

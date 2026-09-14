@@ -110,7 +110,7 @@
           Join the Worktales sales talent network. We match salespeople with roles where they&rsquo;re set up to win, from dedicated remote teams to senior commercial roles across the region and beyond. Tell us what you&rsquo;re looking for, and we&rsquo;ll bring you the opportunities, often before they&rsquo;re public.
         </p>
         <div class="hero-ctas">
-          <a href="mailto:info@worktales.com?subject=Join%20the%20Worktales%20sales%20talent%20network&body=Hi%20Worktales%20team%2C%0D%0A%0D%0AI%27d%20like%20to%20join%20your%20sales%20talent%20network.%20A%20bit%20about%20me%3A%0D%0A%0D%0A-%20Current%20role%20%2F%20title%3A%0D%0A-%20Years%20in%20sales%3A%0D%0A-%20Location%20%26%20remote%20preference%3A%0D%0A-%20The%20kind%20of%20role%20I%27m%20looking%20for%3A%0D%0A%0D%0A%28Please%20attach%20your%20CV%20before%20sending.%29%0D%0A%0D%0AThanks%21" class="btn btn-primary">Submit your profile <i class="fas fa-arrow-right"></i></a>
+          <a href="#profile" class="btn btn-primary">Submit your profile <i class="fas fa-arrow-right"></i></a>
           <!-- label is updated with the live role count by homepage.js -->
           <a href="#roles" class="btn btn-ghost" id="rolesCountCta">View open roles</a>
         </div>
@@ -247,6 +247,82 @@
 </section>
 
 <!-- ============================================================
+     SUBMIT YOUR PROFILE  (native form → /api/profile → Recruit CRM)
+     ============================================================ -->
+<section class="pillars section-padding" id="profile">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Submit your profile</div>
+      <h2>Join the <span class="accent">talent network.</span></h2>
+      <p class="pillars-lede">Tell us about yourself and attach your CV. It takes a couple of minutes, and you&rsquo;ll hear from a real person on our team.</p>
+    </div>
+
+    <div class="webinar-register profile-register">
+      <form class="contact-form profile-form" data-profile novalidate>
+        <!-- Honeypot: hidden from humans, bots fill it -->
+        <div class="form-group hp-field" aria-hidden="true">
+          <label for="pf-website">Website</label>
+          <input type="text" id="pf-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="pf-first-name" class="sr-only">First name</label>
+            <input type="text" id="pf-first-name" name="first_name" placeholder="First name *" autocomplete="given-name" required>
+          </div>
+          <div class="form-group">
+            <label for="pf-last-name" class="sr-only">Last name</label>
+            <input type="text" id="pf-last-name" name="last_name" placeholder="Last name *" autocomplete="family-name" required>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="pf-email" class="sr-only">Email address</label>
+            <input type="email" id="pf-email" name="email" placeholder="Email address *" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="pf-phone" class="sr-only">Phone number</label>
+            <input type="tel" id="pf-phone" name="phone" placeholder="Phone number" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="pf-linkedin" class="sr-only">LinkedIn profile URL</label>
+          <input type="url" id="pf-linkedin" name="linkedin" placeholder="LinkedIn profile URL" autocomplete="url">
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="pf-city" class="sr-only">City</label>
+            <input type="text" id="pf-city" name="city" placeholder="City" autocomplete="address-level2">
+          </div>
+          <div class="form-group">
+            <label for="pf-country" class="sr-only">Country</label>
+            <input type="text" id="pf-country" name="country" placeholder="Country" autocomplete="country-name">
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="pf-position" class="sr-only">Current role or title</label>
+            <input type="text" id="pf-position" name="position" placeholder="Current role / title" autocomplete="organization-title">
+          </div>
+          <div class="form-group">
+            <label for="pf-experience" class="sr-only">Years in sales</label>
+            <input type="number" id="pf-experience" name="experience" placeholder="Years in sales" min="0" max="60" inputmode="numeric">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="pf-resume" class="file-field">
+            <i class="fas fa-paperclip" aria-hidden="true"></i>
+            <span class="file-field-label" data-default="Attach your CV * (PDF or Word, max 5 MB)">Attach your CV * (PDF or Word, max 5 MB)</span>
+          </label>
+          <input type="file" id="pf-resume" name="resume" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+        </div>
+        <button type="submit" class="btn btn-primary contact-submit">Submit my profile <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+        <p class="form-status" role="status" aria-live="polite" hidden></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
      CLOSING CTA
      ============================================================ -->
 <section class="cta-band">
@@ -256,7 +332,7 @@
       Send us your profile and CV. We&rsquo;ll get to know what you&rsquo;re after, then bring you the opportunities, with a real team behind you the whole way.
     </p>
     <div class="btns">
-      <a href="mailto:info@worktales.com?subject=Join%20the%20Worktales%20sales%20talent%20network&body=Hi%20Worktales%20team%2C%0D%0A%0D%0AI%27d%20like%20to%20join%20your%20sales%20talent%20network.%20A%20bit%20about%20me%3A%0D%0A%0D%0A-%20Current%20role%20%2F%20title%3A%0D%0A-%20Years%20in%20sales%3A%0D%0A-%20Location%20%26%20remote%20preference%3A%0D%0A-%20The%20kind%20of%20role%20I%27m%20looking%20for%3A%0D%0A%0D%0A%28Please%20attach%20your%20CV%20before%20sending.%29%0D%0A%0D%0AThanks%21" class="btn btn-primary">Submit your profile <i class="fas fa-arrow-right"></i></a>
+      <a href="#profile" class="btn btn-primary">Submit your profile <i class="fas fa-arrow-right"></i></a>
     </div>
   </div>
 </section>
