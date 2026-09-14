@@ -1,8 +1,8 @@
 // Cloudflare Pages Function: POST /api/profile
 // Talent-pool submission: creates (or updates) a candidate in Recruit CRM
-// with their CV attached. No job application — this is the general
-// "join the network" form on talent.html. Token lives in the Pages
-// project's environment variables (RECRUITCRM_API_TOKEN).
+// with their CV attached. When a job_slug is included (the "Apply now"
+// flow on talent.html) the candidate is also applied to that job. Token
+// lives in the Pages project's environment variables (RECRUITCRM_API_TOKEN).
 
 const API_BASE = "https://api.recruitcrm.io/v1";
 const MAX_CV_BYTES = 5 * 1024 * 1024;
@@ -45,6 +45,7 @@ export async function onRequestPost({ request, env }) {
   const country = field("country");
   const position = field("position");
   const experience = field("experience");
+  const job_slug = field("job_slug");
   const resume = form.get("resume");
 
   if (!first_name || !last_name || !email) {
@@ -67,6 +68,26 @@ export async function onRequestPost({ request, env }) {
   }
   if (!CV_TYPES.has(resume.type) && !CV_EXT.test(resume.name)) {
     return json({ ok: false, error: "Please upload your CV as a PDF or Word document." }, 400);
+  }
+  if (job_slug && !/^[A-Za-z0-9]+$/.test(job_slug)) {
+    return json({ ok: false, error: "Invalid role." }, 400);
+  }
+
+  // Only apply to slugs that exist in the site's published jobs.json —
+  // prevents this endpoint from writing to arbitrary CRM records.
+  if (job_slug) {
+    try {
+      const res = await fetch(new URL("/jobs.json", request.url));
+      if (res.ok) {
+        const { jobs } = await res.json();
+        const job = (jobs || []).find((j) => j.slug === job_slug);
+        if (!job || job.status_id !== 1) {
+          return json({ ok: false, error: "This role is no longer open for applications." }, 400);
+        }
+      }
+    } catch {
+      // jobs.json unavailable — fall through rather than block the application
+    }
   }
 
   const headers = {
@@ -92,28 +113,46 @@ export async function onRequestPost({ request, env }) {
     return body;
   };
 
+  let candidateSlug = null;
   const createRes = await fetch(`${API_BASE}/candidates`, {
     method: "POST",
     headers,
     body: buildBody(),
   });
-  if (createRes.ok) return json({ ok: true });
-
-  // Likely a duplicate email — update the existing candidate instead so a
-  // returning candidate can refresh their CV.
-  const searchRes = await fetch(
-    `${API_BASE}/candidates/search?email=${encodeURIComponent(email)}`,
-    { headers }
-  );
-  const slug = searchRes.ok ? (await searchRes.json())?.data?.[0]?.slug : null;
-  if (slug) {
-    const updateRes = await fetch(`${API_BASE}/candidates/${slug}`, {
-      method: "POST",
-      headers,
-      body: buildBody(),
-    });
-    if (updateRes.ok) return json({ ok: true });
+  if (createRes.ok) {
+    candidateSlug = (await createRes.json().catch(() => ({}))).slug || null;
+  } else {
+    // Likely a duplicate email — update the existing candidate instead so a
+    // returning candidate can refresh their CV.
+    const searchRes = await fetch(
+      `${API_BASE}/candidates/search?email=${encodeURIComponent(email)}`,
+      { headers }
+    );
+    const slug = searchRes.ok ? (await searchRes.json())?.data?.[0]?.slug : null;
+    if (slug) {
+      const updateRes = await fetch(`${API_BASE}/candidates/${slug}`, {
+        method: "POST",
+        headers,
+        body: buildBody(),
+      });
+      if (updateRes.ok) candidateSlug = slug;
+    }
   }
 
-  return json({ ok: false, error: "We couldn't save your profile. Please try again." }, 502);
+  if (!candidateSlug) {
+    return json({ ok: false, error: "We couldn't save your profile. Please try again." }, 502);
+  }
+  if (!job_slug) return json({ ok: true });
+
+  const applyRes = await fetch(
+    `${API_BASE}/candidates/${candidateSlug}/apply?job_slug=${encodeURIComponent(job_slug)}`,
+    { method: "POST", headers }
+  );
+  if (applyRes.ok) return json({ ok: true });
+
+  // Re-applying to the same job is fine from the candidate's point of view.
+  const applyErr = await applyRes.text().catch(() => "");
+  if (/already/i.test(applyErr)) return json({ ok: true });
+
+  return json({ ok: false, error: "We saved your profile but couldn't attach it to this role. Please try again." }, 502);
 }

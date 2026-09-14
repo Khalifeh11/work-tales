@@ -259,6 +259,13 @@
 
     <div class="webinar-register profile-register">
       <form class="contact-form profile-form" data-profile novalidate>
+        <!-- Set by homepage.js when the candidate clicks "Apply now" on a role -->
+        <input type="hidden" name="job_slug" value="">
+        <p class="profile-role" hidden>
+          <i class="fas fa-briefcase" aria-hidden="true"></i>
+          <span>Applying for <strong class="profile-role-name"></strong></span>
+          <button type="button" class="profile-role-clear">Change</button>
+        </p>
         <!-- Honeypot: hidden from humans, bots fill it -->
         <div class="form-group hp-field" aria-hidden="true">
           <label for="pf-website">Website</label>
@@ -318,6 +325,18 @@
         <button type="submit" class="btn btn-primary contact-submit">Submit my profile <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
         <p class="form-status" role="status" aria-live="polite" hidden></p>
       </form>
+      <!-- Shown by homepage.js in place of the form after a successful submission -->
+      <div class="profile-thanks" role="status" aria-live="polite" hidden>
+        <div class="profile-thanks-icon"><i class="fas fa-check" aria-hidden="true"></i></div>
+        <h3>Thanks, <span class="profile-thanks-name"></span> you&rsquo;re in.</h3>
+        <p class="profile-thanks-lede" data-pool="Your profile and CV are with the Worktales team. Here&rsquo;s what happens next:" data-role="Your application for <strong></strong> is with the Worktales team. Here&rsquo;s what happens next:">Your profile and CV are with the Worktales team. Here&rsquo;s what happens next:</p>
+        <ol class="profile-thanks-steps">
+          <li>We review your profile against the roles we&rsquo;re hiring for now.</li>
+          <li>If there&rsquo;s a fit, a member of the team reaches out to set up an intro call.</li>
+          <li>Even if there&rsquo;s nothing right now, you&rsquo;re in the network for what&rsquo;s next.</li>
+        </ol>
+        <a href="#roles" class="btn btn-ghost">Browse open roles <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
     </div>
   </div>
 </section>
