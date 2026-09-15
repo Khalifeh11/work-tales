@@ -222,9 +222,11 @@ if (profileForm) {
 
   profileForm.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const { first_name, last_name, email } = profileForm.elements;
-    if (!first_name.value.trim() || !last_name.value.trim() || !email.value.trim()) {
-      return setStatus('Please fill in your first name, last name, and email.', 'error');
+    const { first_name } = profileForm.elements;
+    const missing = [...profileForm.querySelectorAll('input[required]:not([type="file"])')].find((el) => !el.value.trim());
+    if (missing) {
+      missing.focus();
+      return setStatus('Please fill in all required fields (marked *).', 'error');
     }
     const file = fileInput.files[0];
     if (!file) return setStatus('Please attach your CV.', 'error');

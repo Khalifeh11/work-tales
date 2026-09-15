@@ -45,11 +45,16 @@ export async function onRequestPost({ request, env }) {
   const country = field("country");
   const position = field("position");
   const experience = field("experience");
+  const github = field("github");
+  const current_salary = field("current_salary").replace(/[^\d.]/g, "");
+  const salary_expectation = field("salary_expectation").replace(/[^\d.]/g, "");
+  const notice_period = field("notice_period");
+  const languages = field("languages");
   const job_slug = field("job_slug");
   const resume = form.get("resume");
 
-  if (!first_name || !last_name || !email) {
-    return json({ ok: false, error: "Please fill in your name and email." }, 400);
+  if (!first_name || !last_name || !email || !phone || !city || !country || !position || !experience) {
+    return json({ ok: false, error: "Please fill in all required fields." }, 400);
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return json({ ok: false, error: "Please enter a valid email address." }, 400);
@@ -57,8 +62,14 @@ export async function onRequestPost({ request, env }) {
   if (linkedin && !/^https?:\/\/([a-z]{2,3}\.)?linkedin\.com\//i.test(linkedin)) {
     return json({ ok: false, error: "Please enter a valid LinkedIn URL." }, 400);
   }
-  if (experience && !/^\d{1,2}$/.test(experience)) {
+  if (!/^\d{1,2}$/.test(experience)) {
     return json({ ok: false, error: "Years of experience must be a number." }, 400);
+  }
+  if (github && !/^https?:\/\/(www\.)?github\.com\//i.test(github)) {
+    return json({ ok: false, error: "Please enter a valid GitHub URL." }, 400);
+  }
+  if (notice_period && !/^\d{1,3}$/.test(notice_period)) {
+    return json({ ok: false, error: "Notice period must be a number of days." }, 400);
   }
   if (!(resume instanceof File) || !resume.size) {
     return json({ ok: false, error: "Please attach your CV." }, 400);
@@ -102,12 +113,17 @@ export async function onRequestPost({ request, env }) {
     body.set("first_name", first_name);
     body.set("last_name", last_name);
     body.set("email", email);
-    if (phone) body.set("contact_number", phone);
+    body.set("contact_number", phone);
     if (linkedin) body.set("linkedin", linkedin);
-    if (city) body.set("city", city);
-    if (country) body.set("country", country);
-    if (position) body.set("position", position);
-    if (experience) body.set("total_experience", experience);
+    body.set("city", city);
+    body.set("country", country);
+    body.set("position", position);
+    body.set("total_experience", experience);
+    if (github) body.set("github", github);
+    if (current_salary) body.set("current_salary", current_salary);
+    if (salary_expectation) body.set("salary_expectation", salary_expectation);
+    if (notice_period) body.set("notice_period", notice_period);
+    if (languages) body.set("language_skills", languages);
     body.set("source", "worktales.com");
     body.set("resume", resume, resume.name);
     return body;

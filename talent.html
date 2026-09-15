@@ -288,32 +288,56 @@
           </div>
           <div class="form-group">
             <label for="pf-phone" class="sr-only">Phone number</label>
-            <input type="tel" id="pf-phone" name="phone" placeholder="Phone number" autocomplete="tel">
+            <input type="tel" id="pf-phone" name="phone" placeholder="Phone number *" autocomplete="tel" required>
           </div>
         </div>
-        <div class="form-group">
-          <label for="pf-linkedin" class="sr-only">LinkedIn profile URL</label>
-          <input type="url" id="pf-linkedin" name="linkedin" placeholder="LinkedIn profile URL" autocomplete="url">
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="pf-linkedin" class="sr-only">LinkedIn profile URL</label>
+            <input type="url" id="pf-linkedin" name="linkedin" placeholder="LinkedIn profile URL" autocomplete="url">
+          </div>
+          <div class="form-group">
+            <label for="pf-github" class="sr-only">GitHub profile URL</label>
+            <input type="url" id="pf-github" name="github" placeholder="GitHub profile URL">
+          </div>
         </div>
         <div class="contact-row">
           <div class="form-group">
             <label for="pf-city" class="sr-only">City</label>
-            <input type="text" id="pf-city" name="city" placeholder="City" autocomplete="address-level2">
+            <input type="text" id="pf-city" name="city" placeholder="City *" autocomplete="address-level2" required>
           </div>
           <div class="form-group">
             <label for="pf-country" class="sr-only">Country</label>
-            <input type="text" id="pf-country" name="country" placeholder="Country" autocomplete="country-name">
+            <input type="text" id="pf-country" name="country" placeholder="Country *" autocomplete="country-name" required>
           </div>
         </div>
         <div class="contact-row">
           <div class="form-group">
             <label for="pf-position" class="sr-only">Current role or title</label>
-            <input type="text" id="pf-position" name="position" placeholder="Current role / title" autocomplete="organization-title">
+            <input type="text" id="pf-position" name="position" placeholder="Current role / title *" autocomplete="organization-title" required>
           </div>
           <div class="form-group">
-            <label for="pf-experience" class="sr-only">Years in sales</label>
-            <input type="number" id="pf-experience" name="experience" placeholder="Years in sales" min="0" max="60" inputmode="numeric">
+            <label for="pf-experience" class="sr-only">Years of experience</label>
+            <input type="number" id="pf-experience" name="experience" placeholder="Years of experience *" min="0" max="60" inputmode="numeric" required>
           </div>
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="pf-current-salary" class="sr-only">Current salary</label>
+            <input type="text" id="pf-current-salary" name="current_salary" placeholder="Current salary" inputmode="numeric">
+          </div>
+          <div class="form-group">
+            <label for="pf-expected-salary" class="sr-only">Expected salary</label>
+            <input type="text" id="pf-expected-salary" name="salary_expectation" placeholder="Expected salary" inputmode="numeric">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="pf-notice" class="sr-only">Notice period in days</label>
+          <input type="number" id="pf-notice" name="notice_period" placeholder="Notice period (days)" min="0" max="365" inputmode="numeric">
+        </div>
+        <div class="form-group">
+          <label for="pf-languages" class="sr-only">Languages and proficiency</label>
+          <input type="text" id="pf-languages" name="languages" placeholder="Languages you speak, with level (e.g. Arabic native, English fluent)">
         </div>
         <div class="form-group">
           <label for="pf-resume" class="file-field">
