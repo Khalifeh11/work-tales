@@ -64,7 +64,7 @@ navMenu.querySelectorAll('a.nav-link').forEach(a => {
 });
 
 // Contact form → build a mailto draft (no backend)
-const contactForm = document.querySelector('.contact-form');
+const contactForm = document.querySelector('.contact-form:not([data-profile])');
 if (contactForm) {
   contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -132,16 +132,24 @@ if (rolesList) {
     return items.length ? `<ul class="role-card-meta">${items.join('')}</ul>` : '';
   };
 
+  // With the native profile form on the page, "Apply now" binds the form to
+  // the role; otherwise fall back to Recruit CRM's hosted apply page.
+  const nativeApply = !!document.querySelector('form[data-profile]');
   const card = (job) => {
     const applyUrl = job.application_form_url || JOBS_BOARD_URL;
+    const cta = nativeApply
+      ? `<button type="button" class="btn btn-primary role-card-cta" data-apply-slug="${esc(job.slug)}" data-apply-name="${esc(job.name)}">
+          Apply now <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </button>`
+      : `<a class="btn btn-primary role-card-cta" href="${esc(applyUrl)}" target="_blank" rel="noopener">
+          Apply now <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>`;
     return `
       <article class="role-card">
         <h3 class="role-card-title">${esc(job.name)}</h3>
         ${cardMeta(job)}
         ${job.description ? `<p class="role-card-desc">${esc(job.description)}</p>` : ''}
-        <a class="btn btn-primary role-card-cta" href="${esc(applyUrl)}" target="_blank" rel="noopener">
-          Apply now <i class="fas fa-arrow-right" aria-hidden="true"></i>
-        </a>
+        ${cta}
       </article>`;
   };
 
@@ -171,3 +179,86 @@ if (rolesList) {
 }
 
 
+
+// Talent page → profile submission via /api/profile (Cloudflare Pages Function → Recruit CRM)
+const profileForm = document.querySelector('form[data-profile]');
+if (profileForm) {
+  const statusEl = profileForm.querySelector('.form-status');
+  const submitBtn = profileForm.querySelector('button[type="submit"]');
+  const fileInput = profileForm.elements.resume;
+  const fileField = profileForm.querySelector('.file-field');
+  const fileLabel = profileForm.querySelector('.file-field-label');
+  const MAX_CV_BYTES = 5 * 1024 * 1024;
+
+  const setStatus = (message, kind) => {
+    statusEl.textContent = message;
+    statusEl.className = `form-status ${kind}`;
+    statusEl.hidden = false;
+  };
+
+  // "Apply now" on a role card → bind the form to that job and jump to it
+  const roleBox = profileForm.querySelector('.profile-role');
+  const roleName = profileForm.querySelector('.profile-role-name');
+  const setRole = (slug, name) => {
+    profileForm.elements.job_slug.value = slug;
+    roleName.textContent = name;
+    roleBox.hidden = !slug;
+    submitBtn.firstChild.textContent = slug ? 'Submit my application ' : 'Submit my profile ';
+  };
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-apply-slug]');
+    if (!btn) return;
+    setRole(btn.dataset.applySlug, btn.dataset.applyName);
+    document.getElementById('profile').scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => profileForm.elements.first_name.focus({ preventScroll: true }), 500);
+  });
+  profileForm.querySelector('.profile-role-clear').addEventListener('click', () => setRole('', ''));
+
+  fileInput.addEventListener('change', () => {
+    const file = fileInput.files[0];
+    fileLabel.textContent = file ? file.name : fileLabel.dataset.default;
+    fileField.classList.toggle('has-file', !!file);
+  });
+
+  profileForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const { first_name } = profileForm.elements;
+    const missing = [...profileForm.querySelectorAll('input[required]:not([type="file"])')].find((el) => !el.value.trim());
+    if (missing) {
+      missing.focus();
+      return setStatus('Please fill in all required fields (marked *).', 'error');
+    }
+    const file = fileInput.files[0];
+    if (!file) return setStatus('Please attach your CV.', 'error');
+    if (file.size > MAX_CV_BYTES) return setStatus('Your CV must be under 5 MB.', 'error');
+
+    submitBtn.disabled = true;
+    const originalLabel = submitBtn.innerHTML;
+    submitBtn.textContent = 'Sending…';
+    try {
+      const res = await fetch('/api/profile', { method: 'POST', body: new FormData(profileForm) });
+      const out = await res.json().catch(() => ({}));
+      if (res.ok && out.ok) {
+        const thanks = profileForm.parentElement.querySelector('.profile-thanks');
+        thanks.querySelector('.profile-thanks-name').textContent = first_name.value.trim() + ' —';
+        const lede = thanks.querySelector('.profile-thanks-lede');
+        if (profileForm.elements.job_slug.value) {
+          lede.innerHTML = lede.dataset.role;
+          lede.querySelector('strong').textContent = roleName.textContent;
+        } else {
+          lede.innerHTML = lede.dataset.pool;
+        }
+        profileForm.hidden = true;
+        thanks.hidden = false;
+        thanks.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+      setStatus(out.error || 'Something went wrong. Please try again, or email us at info@worktales.com.', 'error');
+    } catch {
+      setStatus('Network error — please check your connection and try again.', 'error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalLabel;
+    }
+  });
+}
