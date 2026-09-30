@@ -3407,3 +3407,14 @@ button.nav-link {
   text-decoration: underline; cursor: pointer;
 }
 .profile-form .profile-role-clear:hover { color: var(--text); }
+.profile-form .form-divider {
+  display: flex; align-items: center; gap: 14px;
+  margin: 10px 0 2px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+.profile-form .form-divider::before,
+.profile-form .form-divider::after {
+  content: ""; flex: 1; height: 1px;
+  background: var(--border-strong);
+}
