@@ -3418,3 +3418,9 @@ button.nav-link {
   content: ""; flex: 1; height: 1px;
   background: var(--border-strong);
 }
+
+/* Workshop registration (workshops.html → Google Form) */
+.webinar-form textarea { min-height: 96px; }
+.profile-thanks .btn .fa-whatsapp { font-size: 1.05rem; }
+.profile-thanks .workshop-thanks-note { margin: 18px 0 0; font-size: 0.88rem; }
+.profile-thanks:focus { outline: none; }

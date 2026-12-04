@@ -64,7 +64,7 @@ navMenu.querySelectorAll('a.nav-link').forEach(a => {
 });
 
 // Contact form → build a mailto draft (no backend)
-const contactForm = document.querySelector('.contact-form:not([data-profile])');
+const contactForm = document.querySelector('.contact-form:not([data-profile]):not([data-workshop])');
 if (contactForm) {
   contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -254,6 +254,80 @@ if (profileForm) {
         return;
       }
       setStatus(out.error || 'Something went wrong. Please try again, or email us at info@worktales.com.', 'error');
+    } catch {
+      setStatus('Network error — please check your connection and try again.', 'error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalLabel;
+    }
+  });
+}
+
+// Workshops page → registration posted straight to the Google Form
+// (formResponse). Field names in workshops.html are the form's entry IDs.
+// Google sends no CORS headers, so the response is opaque: a request that
+// leaves the browser is treated as success.
+const workshopForm = document.querySelector('form[data-workshop]');
+if (workshopForm) {
+  const statusEl = workshopForm.querySelector('.form-status');
+  const submitBtn = workshopForm.querySelector('button[type="submit"]');
+  const setStatus = (message, kind) => {
+    statusEl.textContent = message;
+    statusEl.className = `form-status ${kind}`;
+    statusEl.hidden = false;
+  };
+
+  // "Other" in a dropdown reveals its free-text field
+  workshopForm.querySelectorAll('select[data-other]').forEach((select) => {
+    const other = document.getElementById(select.dataset.other);
+    select.addEventListener('change', () => {
+      const on = select.value === '__other_option__';
+      other.closest('.form-group').hidden = !on;
+      other.required = on;
+      if (on) other.focus();
+    });
+  });
+
+  workshopForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fields = [...workshopForm.querySelectorAll('[required]')];
+    const missing = fields.find((el) => !el.value.trim());
+    if (missing) {
+      missing.focus();
+      return setStatus('Please fill in all required fields (marked *).', 'error');
+    }
+    const email = workshopForm.querySelector('input[type="email"]');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+      email.focus();
+      return setStatus('Please enter a valid email address.', 'error');
+    }
+
+    const showThanks = () => {
+      const thanks = workshopForm.parentElement.querySelector('.profile-thanks');
+      workshopForm.hidden = true;
+      thanks.hidden = false;
+      thanks.focus({ preventScroll: true });
+      thanks.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    // Honeypot filled → bot: pretend success, send nothing
+    if (workshopForm.elements.website.value) return showThanks();
+
+    const body = new URLSearchParams();
+    for (const [key, value] of new FormData(workshopForm)) {
+      if (!key.startsWith('entry.')) continue;
+      // Skip the "Other" text unless its dropdown is set to Other
+      if (key.endsWith('.other_option_response') &&
+          workshopForm.elements[key.replace('.other_option_response', '')].value !== '__other_option__') continue;
+      body.append(key, value.toString().trim());
+    }
+    body.append('pageHistory', '0,1'); // the Google Form has 2 pages
+
+    submitBtn.disabled = true;
+    const originalLabel = submitBtn.innerHTML;
+    submitBtn.textContent = 'Sending…';
+    try {
+      await fetch(workshopForm.action, { method: 'POST', mode: 'no-cors', body });
+      showThanks();
     } catch {
       setStatus('Network error — please check your connection and try again.', 'error');
     } finally {

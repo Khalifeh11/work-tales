@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Workshop: Build Your Sales Engine in One Day | Worktales</title>
+<meta name="description" content="A practical Worktales workshop in Beirut: turn your revenue goal into a clear 90-day sales plan you can follow every week." />
+<link rel="canonical" href="https://worktales.com/workshops" />
+<meta name="theme-color" content="#000000" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Workshop: Build Your Sales Engine in One Day | Worktales" />
+<meta property="og:description" content="Turn your revenue goal into a clear 90-day sales plan you can follow every week." />
+<meta property="og:url" content="https://worktales.com/workshops" />
+<meta property="og:image" content="https://worktales.com/assets/worktales.png" />
+
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="homepage.css">
+<!-- Apollo website visitor tracker -->
+<script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");
+o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,
+o.onload=function(){window.trackingFunctions.onLoad({appId:"6a50ef7bc75b1600180045c4"})},
+document.head.appendChild(o)}initApollo();</script>
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER / NAV  (shared with homepage; links point back to index)
+     ============================================================ -->
+<header class="header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <div class="nav-logo">
+      <a href="/" aria-label="Worktales home">
+        <img src="assets/worktales.png" alt="Worktales" class="nav-logo-img">
+        <span class="sr-only">Worktales</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-menu" id="navMenu">
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Businesses <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/diagnose" role="menuitem">
+            <span class="ico"><i class="fas fa-magnifying-glass-chart"></i></span>
+            <span>
+              <span class="label">Diagnose</span>
+              <span class="desc">See what is working, what is not, and where to focus first.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/develop" role="menuitem">
+            <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
+            <span>
+              <span class="label">Develop</span>
+              <span class="desc">Build the strategy, governance, and team to perform.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/deliver" role="menuitem">
+            <span class="ico"><i class="fas fa-graduation-cap"></i></span>
+            <span>
+              <span class="label">Deliver</span>
+              <span class="desc">Develop people, strengthen leadership, sustain performance.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">
+          For Salespeople <i class="fas fa-chevron-down chev"></i>
+        </button>
+        <div class="dropdown" role="menu">
+          <a class="dropdown-item" href="/talent" role="menuitem">
+            <span class="ico"><i class="fas fa-compass"></i></span>
+            <span>
+              <span class="label">Join Talent Pool</span>
+              <span class="desc">Join our sales talent network and get matched to roles.</span>
+            </span>
+          </a>
+          <a class="dropdown-item" href="/workshops" role="menuitem" aria-current="page">
+            <span class="ico"><i class="fas fa-chalkboard-user"></i></span>
+            <span>
+              <span class="label">Workshops</span>
+              <span class="desc">Hands-on sessions to build a sales plan you can follow.</span>
+            </span>
+          </a>
+        </div>
+      </li>
+      <li><a class="nav-link" href="/aboutus">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============================================================
+     PAGE HERO  (featured upcoming workshop)
+     ============================================================ -->
+<section class="page-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="page-hero-grid">
+      <div class="page-hero-copy">
+        <div class="eyebrow"><span>Workshop</span></div>
+        <h1>Build your sales engine <span class="accent">in one day.</span></h1>
+        <p class="lede">
+          Build a sales plan you can actually follow. Join Worktales for a practical workshop designed to help you turn your revenue goal into a clear 90-day sales plan that fits your business, resources, and weekly schedule.
+        </p>
+        <div class="hero-ctas">
+          <a href="#register" class="btn btn-primary">Reserve your spot <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Featured upcoming workshop. Hardcoded — keep the date, time and
+           venue in sync with the #register section and the Google Form. -->
+      <aside class="hire-card webinar-feature">
+        <div class="hire-card-glow"></div>
+        <div class="hire-card-head">
+          <span class="hire-card-eyebrow">Next workshop</span>
+          <span class="hire-card-title">Turn your revenue goal into a plan you can follow every week.</span>
+        </div>
+        <ul class="webinar-facts">
+          <li><i class="fas fa-calendar-day" aria-hidden="true"></i> Saturday, 9 January 2027</li>
+          <li><i class="fas fa-clock" aria-hidden="true"></i> 9:30 AM &ndash; 1:30 PM</li>
+          <li><i class="fas fa-location-dot" aria-hidden="true"></i> The Smallville Hotel, Beirut</li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="hero-meta hero-proof">
+      <div class="hero-meta-item">
+        <div class="num">1 day</div>
+        <div class="lbl">One morning, 9:30 AM to 1:30 PM</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">90 days</div>
+        <div class="lbl">Leave with a 90-day sales plan</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="num">In person</div>
+        <div class="lbl">The Smallville Hotel, Beirut</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT THIS WORKSHOP
+     ============================================================ -->
+<section class="individuals audience-zone section-padding">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title audience-eyebrow">About this workshop</div>
+      <h2>A sales plan you can <span class="accent">actually follow.</span></h2>
+    </div>
+
+    <div class="indiv-grid">
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-list-check"></i></span>
+          <h3 class="indiv-title">What you will work on</h3>
+        </div>
+        <ul class="indiv-list">
+          <li>Set a realistic 90-day revenue and sales activity target.</li>
+          <li>Choose one customer group to focus on.</li>
+          <li>Select 2&ndash;3 sales channels that fit your customers and capacity.</li>
+          <li>Write practical first-contact and follow-up messages.</li>
+          <li>Build a weekly sales routine and take your first steps.</li>
+        </ul>
+      </article>
+
+      <article class="indiv-card">
+        <div class="indiv-head">
+          <span class="pillar-icon" aria-hidden="true"><i class="fas fa-users"></i></span>
+          <h3 class="indiv-title">Who it&rsquo;s for</h3>
+        </div>
+        <div class="indiv-pills">
+          <span>Business Owners</span>
+          <span>Entrepreneurs &amp; Startup Founders</span>
+          <span>Freelancers &amp; Consultants</span>
+          <span>Sales Professionals</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REGISTER  (native form → Google Forms formResponse, see homepage.js)
+     Field names are the Google Form's entry IDs. If a question is
+     edited in the Google Form, re-check its entry ID here.
+     ============================================================ -->
+<section class="pillars section-padding" id="register">
+  <div class="container">
+    <div class="pillars-intro">
+      <div class="section-title">Reserve your spot</div>
+      <h2>Save your <span class="accent">seat.</span></h2>
+      <p class="pillars-lede">After submitting this form, contact the Worktales workshop coordinator to receive the booking information and confirm your place. Limited seats. Your place is confirmed only after booking confirmation.</p>
+    </div>
+
+    <div class="webinar-register">
+      <form class="contact-form webinar-form" data-workshop novalidate
+            action="https://docs.google.com/forms/d/e/1FAIpQLSczm8ZjpbRLdC0DuCUoe0wsP8sdZFGY-8KlqjE8864S-7UyRw/formResponse">
+        <!-- Honeypot: hidden from humans, bots fill it -->
+        <div class="form-group hp-field" aria-hidden="true">
+          <label for="ws-website">Website</label>
+          <input type="text" id="ws-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="ws-name" class="sr-only">Full name</label>
+            <input type="text" id="ws-name" name="entry.626248130" placeholder="Full name *" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="ws-whatsapp" class="sr-only">WhatsApp number, with country code</label>
+            <input type="tel" id="ws-whatsapp" name="entry.1982034902" placeholder="WhatsApp (+ country code) *" autocomplete="tel" required>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="form-group">
+            <label for="ws-email" class="sr-only">Email address</label>
+            <input type="email" id="ws-email" name="entry.1872518496" placeholder="Email address *" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="ws-company" class="sr-only">Business or company name</label>
+            <input type="text" id="ws-company" name="entry.1574323035" placeholder="Business / company name *" autocomplete="organization" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="ws-offer" class="sr-only">What does your business offer?</label>
+          <textarea id="ws-offer" name="entry.1755567460" placeholder="What does your business offer? *" rows="3" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="ws-role" class="sr-only">Which best describes you?</label>
+          <select id="ws-role" name="entry.1084654627" data-other="ws-role-other" required>
+            <option value="" disabled selected>Which best describes you? *</option>
+            <option>Business owner</option>
+            <option>Entrepreneur / startup founder</option>
+            <option>Freelancer / consultant</option>
+            <option>Sales professional</option>
+            <option value="__other_option__">Other</option>
+          </select>
+          <i class="fas fa-chevron-down form-select-chev" aria-hidden="true"></i>
+        </div>
+        <div class="form-group" hidden>
+          <label for="ws-role-other" class="sr-only">Describe yourself</label>
+          <input type="text" id="ws-role-other" name="entry.1084654627.other_option_response" placeholder="Please specify *">
+        </div>
+        <div class="form-group">
+          <label for="ws-challenge" class="sr-only">What is your biggest sales challenge right now?</label>
+          <select id="ws-challenge" name="entry.74378323" data-other="ws-challenge-other" required>
+            <option value="" disabled selected>Biggest sales challenge *</option>
+            <option>Finding new customers</option>
+            <option>Converting inquiries into paying customers</option>
+            <option>Having a clear sales strategy or process</option>
+            <option>Relying mostly on referrals and word of mouth</option>
+            <option>Following up consistently with potential customers</option>
+            <option value="__other_option__">Other</option>
+          </select>
+          <i class="fas fa-chevron-down form-select-chev" aria-hidden="true"></i>
+        </div>
+        <div class="form-group" hidden>
+          <label for="ws-challenge-other" class="sr-only">Describe your biggest sales challenge</label>
+          <input type="text" id="ws-challenge-other" name="entry.74378323.other_option_response" placeholder="Please specify *">
+        </div>
+        <div class="form-group">
+          <label for="ws-goal" class="sr-only">What would you most like to achieve from this workshop?</label>
+          <textarea id="ws-goal" name="entry.1319302508" placeholder="What would you most like to achieve from this workshop? (optional)" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary contact-submit">Register <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+        <p class="form-status" role="status" aria-live="polite" hidden></p>
+      </form>
+      <!-- Shown by homepage.js in place of the form after submission -->
+      <div class="profile-thanks" role="status" aria-live="polite" tabindex="-1" hidden>
+        <div class="profile-thanks-icon"><i class="fas fa-check" aria-hidden="true"></i></div>
+        <h3>Thank you for registering.</h3>
+        <p>Next step: contact the Worktales workshop coordinator on WhatsApp to receive the booking information and confirm your place.</p>
+        <p><strong>AlHasan Khalife</strong> &middot; Managing Partner, Worktales &middot; +961 81 850 817</p>
+        <a href="https://wa.me/96181850817" class="btn btn-primary" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Message on WhatsApp</a>
+        <p class="workshop-thanks-note">Limited seats. Your place is confirmed only after booking confirmation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CLOSING CTA
+     ============================================================ -->
+<section class="cta-band">
+  <div class="container">
+    <h2>Limited seats. <span class="accent">Book yours.</span></h2>
+    <p>
+      Saturday, 9 January 2027 &middot; 9:30 AM &ndash; 1:30 PM &middot; The Smallville Hotel, Beirut
+    </p>
+    <div class="btns">
+      <a href="#register" class="btn btn-primary">Reserve your spot <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER  (shared with homepage)
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <img src="assets/worktales.png" alt="Worktales" class="footer-logo-img">
+        </div>
+        <p class="tagline">Think Sales. Think Worktales.</p>
+        <p>
+          A sales-focused partner operating as one commercial system: diagnose the sales organization, develop the strategy, governance, and team it needs, and deliver the capability to sustain performance.
+        </p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/worktalesofficial/" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=61585264022723" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/worktales.official/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Businesses</h4>
+        <ul>
+          <li><a href="/diagnose">Diagnose</a></li>
+          <li><a href="/develop">Develop</a></li>
+          <li><a href="/deliver">Deliver</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>For Salespeople</h4>
+        <ul>
+          <li><a href="/talent">Join the talent network</a></li>
+          <li><a href="/workshops">Workshops</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/aboutus">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><span><i class="fas fa-map-marker-alt footer-contact-ico"></i> Badaro, Beirut</span></li>
+          <li><a href="mailto:info@worktales.com"><i class="fas fa-envelope footer-contact-ico"></i> info@worktales.com</a></li>
+          <li><a href="tel:+96181850817"><i class="fas fa-phone footer-contact-ico"></i> +961 81 850 817</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Worktales. All rights reserved.</span>
+      <span>Think Sales. Think Worktales.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="homepage.js" defer></script>
+
+</body>
+</html>
