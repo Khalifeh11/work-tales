@@ -320,7 +320,9 @@ if (workshopForm) {
           workshopForm.elements[key.replace('.other_option_response', '')].value !== '__other_option__') continue;
       body.append(key, value.toString().trim());
     }
-    body.append('pageHistory', '0,1'); // the Google Form has 2 pages
+    // Single-page form ("Next step" is a section header, not a page break).
+    // Google returns 400 if pageHistory lists a page that doesn't exist.
+    body.append('pageHistory', '0');
 
     submitBtn.disabled = true;
     const originalLabel = submitBtn.innerHTML;
