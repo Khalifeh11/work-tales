@@ -3422,5 +3422,11 @@ button.nav-link {
 /* Workshop registration (workshops.html → Google Form) */
 .webinar-form textarea { min-height: 96px; }
 .profile-thanks .btn .fa-whatsapp { font-size: 1.05rem; }
-.profile-thanks .workshop-thanks-note { margin: 18px 0 0; font-size: 0.88rem; }
+.profile-thanks .workshop-thanks-note { margin: 0; font-size: 0.88rem; }
+.workshop-thanks-help {
+  margin-top: 26px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.workshop-thanks-help p { font-size: 0.9rem; }
 .profile-thanks:focus { outline: none; }
