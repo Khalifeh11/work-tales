@@ -275,6 +275,16 @@ document.head.appendChild(o)}initApollo();</script>
           <label for="ws-goal" class="sr-only">What would you most like to achieve from this workshop?</label>
           <textarea id="ws-goal" name="entry.1319302508" placeholder="What would you most like to achieve from this workshop? (optional)" rows="3"></textarea>
         </div>
+        <!-- Consent boxes = Google Form checkbox questions. value must match the
+             form's option text exactly, or Google drops the answer silently. -->
+        <div class="form-check">
+          <input type="checkbox" id="ws-terms" name="entry.1133119505" value="I have read and accept the cancellation terms and privacy notice, including that photos and video taken at the workshop may be posted on Worktales social media." required>
+          <label for="ws-terms">I have read and accept the <a href="/workshop-terms" target="_blank" rel="noopener">cancellation terms and privacy notice</a>, including that photos and video taken at the workshop may be posted on Worktales social media. *</label>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="ws-marketing" name="entry.1825051366" value="Yes, send me news and offers about future Worktales workshops and services by email and WhatsApp. I can unsubscribe at any time.">
+          <label for="ws-marketing">Yes, send me news and offers about future Worktales workshops and services by email and WhatsApp. I can unsubscribe at any time.</label>
+        </div>
         <button type="submit" class="btn btn-primary contact-submit">Register <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
         <p class="form-status" role="status" aria-live="polite" hidden></p>
       </form>

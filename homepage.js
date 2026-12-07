@@ -291,10 +291,15 @@ if (workshopForm) {
   workshopForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     const fields = [...workshopForm.querySelectorAll('[required]')];
-    const missing = fields.find((el) => !el.value.trim());
+    const missing = fields.find((el) => el.type !== 'checkbox' && !el.value.trim());
     if (missing) {
       missing.focus();
       return setStatus('Please fill in all required fields (marked *).', 'error');
+    }
+    const unticked = fields.find((el) => el.type === 'checkbox' && !el.checked);
+    if (unticked) {
+      unticked.focus();
+      return setStatus('Please accept the cancellation terms and privacy notice to register.', 'error');
     }
     const email = workshopForm.querySelector('input[type="email"]');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
