@@ -2907,6 +2907,14 @@ button.nav-link {
 }
 .contact-form .form-check label { cursor: pointer; }
 .contact-form .form-check a { color: var(--accent); text-decoration: underline; }
+.contact-form .form-notice {
+  margin: 4px 0 0;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+.contact-form .form-notice strong { color: var(--text); }
+.contact-form .form-notice a { color: var(--accent); text-decoration: underline; }
 
 /* Workshop terms page: plain policy layout */
 .legal-page { padding: clamp(120px, 15vh, 150px) 0 clamp(64px, 10vh, 110px); }
@@ -2935,6 +2943,11 @@ button.nav-link {
 .legal-doc p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.75; margin: 0 0 16px; }
 .legal-doc p strong { color: var(--text); }
 .legal-doc p a:not(.btn) { color: var(--accent); }
+.legal-list { margin: 0 0 20px; padding-left: 22px; color: var(--text-secondary); font-size: 0.95rem; line-height: 1.75; }
+.legal-list li { margin-bottom: 6px; }
+.legal-list li::marker { color: var(--accent); }
+.legal-table td a { color: var(--accent); }
+#prepare, #rights { padding-top: 40px; border-top: 1px solid var(--border-strong); margin-top: 52px; }
 .legal-table-wrap { margin: 24px 0 28px; }
 .legal-table {
   width: 100%;
