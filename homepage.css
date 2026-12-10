@@ -2907,14 +2907,6 @@ button.nav-link {
 }
 .contact-form .form-check label { cursor: pointer; }
 .contact-form .form-check a { color: var(--accent); text-decoration: underline; }
-.contact-form .form-notice {
-  margin: 4px 0 0;
-  font-size: 0.86rem;
-  line-height: 1.6;
-  color: var(--text-secondary);
-}
-.contact-form .form-notice strong { color: var(--text); }
-.contact-form .form-notice a { color: var(--accent); text-decoration: underline; }
 
 /* Workshop terms page: plain policy layout */
 .legal-page { padding: clamp(120px, 15vh, 150px) 0 clamp(64px, 10vh, 110px); }
